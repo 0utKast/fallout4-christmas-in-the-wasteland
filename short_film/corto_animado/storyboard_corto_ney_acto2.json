@@ -1,0 +1,421 @@
+{
+  "act_num": 2,
+  "meta": {
+    "code": "Acto2",
+    "en_code": "Act2",
+    "title_es": "ACTO II · EL VIEJO JUNTO AL FUEGO Y EL PUESTO DE TOMÁS",
+    "title_en": "ACT II · THE FIRE IN THE HILLS & THOMAS'S STAND",
+    "subtitle_es": "106.3 MHz · La Campana de Tregua y la primera chispa",
+    "subtitle_en": "106.3 MHz · The Truce Bell & the First Spark",
+    "music_track": "02_NEY_Sparks_Of_Kindness.mp3"
+  },
+  "video_main": "C:\\Users\\educa\\Documents\\Bandicam\\Fallout4 2026-12-13 07-58-47-613.mp4",
+  "comic_panels_dir": "C:\\proyectos_python\\Mods_Fallout\\navidad_en_el_yermo\\comic_production\\output_guarded\\panels",
+  "characters": [
+    {
+      "filename": "char_nicholas_santa.png",
+      "name": "Nicolás / Santa Claus (Primer Plano)",
+      "char_lock": "jolly elderly Santa Claus Nicholas with round warm cheeks, voluminous pure snowy white beard and mustache, NO glasses, crimson red fur-trimmed Santa cap and plush red coat",
+      "source_sheet": "C:\\proyectos_python\\Mods_Fallout\\navidad_en_el_yermo\\comic_production\\output_guarded\\00_CHARACTER_SHEETS\\char_nicholas_santa.png"
+    },
+    {
+      "filename": "char_nicholas_santa_medium.png",
+      "name": "Nicolás / Santa Claus (Plano Medio)",
+      "char_lock": "jolly wide Santa Claus Nicholas in plush crimson red fur-trimmed Santa coat, wide black leather belt, gold buckle, white fur trim, full snowy white beard, red Santa hat, no glasses",
+      "source_sheet": "C:\\proyectos_python\\Mods_Fallout\\navidad_en_el_yermo\\comic_production\\output_guarded\\panels\\p27_p0.jpg [0.00,0.06,0.48,0.39]"
+    },
+    {
+      "filename": "char_player_vault111.png",
+      "name": "Viajero del Refugio 111 (Primer Plano)",
+      "char_lock": "completely bald shaved-head Black man with smooth bare brown scalp (zero hair, zero sideburns), thin neat dark mustache and light short trimmed chin beard, natural brown eyes, blue-and-yellow Vault 111 jumpsuit collar",
+      "source_sheet": "C:\\proyectos_python\\Mods_Fallout\\navidad_en_el_yermo\\comic_production\\output_guarded\\panels\\p18_p0.jpg [0.00,0.00,0.50,1.00]"
+    },
+    {
+      "filename": "char_player_vault111_medium.png",
+      "name": "Viajero del Refugio 111 (Plano Medio / Espalda 111)",
+      "char_lock": "completely bald shaved-head Black Vault 111 survivor seen in blue-and-yellow Vault jumpsuit with crisp yellow 111 emblem on back and wrist Pip-Boy, no hair, no hat",
+      "source_sheet": "C:\\proyectos_python\\Mods_Fallout\\navidad_en_el_yermo\\comic_production\\output_guarded\\00_CHARACTER_SHEETS\\char_player_vault111_medium.png"
+    },
+    {
+      "filename": "char_clara_buci.png",
+      "name": "Clara Buci (Sótano 104.7 MHz)",
+      "char_lock": "young woman Clara Buci with neat short auburn-brown hair, olive-tan wasteland jacket over light knit scarf",
+      "source_sheet": "C:\\proyectos_python\\Mods_Fallout\\navidad_en_el_yermo\\comic_production\\output_guarded\\00_CHARACTER_SHEETS\\char_clara_buci.png"
+    },
+    {
+      "filename": "char_thomas_ghoul.png",
+      "name": "Tomás (Auténtico Ghoul · Puesto de Agua)",
+      "char_lock": "authentic scarred elderly Fallout wasteland ghoul man Thomas with deeply wrinkled weathered gray-brown skin, sunken noseless ghoul nasal bridge, warm amber eyes, kind gentle expression, worn tan-brown trench coat",
+      "source_sheet": "C:\\proyectos_python\\Mods_Fallout\\navidad_en_el_yermo\\corto_animado_production\\03_CLIPS_FLOW_4K\\S12_4k.mp4 @ t=3.00s [100,40,1540,1480]"
+    },
+    {
+      "filename": "char_matthew_toymaker.png",
+      "name": "Mateo el Juguetero",
+      "char_lock": "gentle elderly toymaker Matthew with neat silver-gray hair, round eyeglasses, khaki-olive jacket over yellow shirt",
+      "source_sheet": "C:\\proyectos_python\\Mods_Fallout\\navidad_en_el_yermo\\comic_production\\output_guarded\\00_CHARACTER_SHEETS\\char_matthew_toymaker.png"
+    },
+    {
+      "filename": "char_caleb_raider.png",
+      "name": "Caleb (Saqueador en Tregua)",
+      "char_lock": "hardened wasteland leader Caleb with receding dark hair, beard stubble, worn tan duster coat over dark shirt",
+      "source_sheet": "C:\\proyectos_python\\Mods_Fallout\\navidad_en_el_yermo\\comic_production\\output_guarded\\00_CHARACTER_SHEETS\\char_caleb_raider.png"
+    },
+    {
+      "filename": "char_martha_caravan.png",
+      "name": "Marta (Jefa de Caravana)",
+      "char_lock": "weathered caravan leader Martha wearing olive knit cap inside golden-tan desert hood and scarf",
+      "source_sheet": "C:\\proyectos_python\\Mods_Fallout\\navidad_en_el_yermo\\comic_production\\output_guarded\\00_CHARACTER_SHEETS\\char_martha_caravan.png"
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "S09",
+      "act_num": 2,
+      "act_code": "Acto2",
+      "title_es": "Me llaman Nicolás",
+      "title_en": "They Call Me Nicholas",
+      "comic_panel": "p09_p0",
+      "comic_anchor_y": 0.45,
+      "comic_anchor_x": 0.5,
+      "end_comic_panel": null,
+      "end_comic_anchor_y": null,
+      "end_comic_anchor_x": null,
+      "ts": 1096.0,
+      "crop": [
+        0.08,
+        0.02,
+        0.92,
+        0.74
+      ],
+      "anchor": [
+        0.5,
+        0.45
+      ],
+      "erase_boxes": [],
+      "gamma": 1.16,
+      "strength": 0.36,
+      "control": 0.78,
+      "seed": 610209,
+      "scene_hint": "jolly white-bearded Nicholas Santa Claus smiling warmly beside forest campfire",
+      "end_ts": null,
+      "flow_mode": "Ingredients to Video",
+      "duration_gen_sec": 12,
+      "duration_reason_es": "Ritmo narrativo estándar del diálogo/escena",
+      "credits": 120,
+      "ingredients": [
+        "char_nicholas_santa.png"
+      ],
+      "speaker": "nicholas",
+      "line_es": "Me llaman Nicolás... aunque hace siglos me daban nombres más largos. Dudaba si en estas ruinas quedaba alguien dispuesto a escuchar.",
+      "line_en": "They call me Nicholas... though centuries ago folks gave me longer names. I wondered whether anyone left in these ruins still cared to listen.",
+      "gameplay": null,
+      "cam_motion": "push_in",
+      "sfx": null,
+      "sfx_offset_s": 0.4,
+      "lip_sync": true,
+      "notes_es": "",
+      "prompt": "High-budget theatrical 1990s graphic-novel cel-shaded animation blending winter wasteland solitude with warm golden holiday candlelight, crisp black ink outlines, painterly brushwork, subtle 35mm film grain, 24fps cinematic anime motion. CANONICAL IDENTITY LOCK: Use char_nicholas_santa.png strictly for Nicholas (Santa Claus)—wide jolly elderly man, voluminous snowy white beard and mustache, plush crimson red fur-trimmed Santa coat with wide black belt and gold buckle, red Santa hat with white fur trim, NEVER wearing glasses. Intimate golden firelight portrait of Nicholas: wide jolly elderly man with billowing snowy-white beard and mustache, plush crimson coat trimmed in white fur, gentle eyes, embers drifting softly as he speaks calmly. Strictly NO burned-in subtitles, NO captions, NO text overlays, NO speech bubbles, NO UI or HUD overlays."
+    },
+    {
+      "shot_id": "S10",
+      "act_num": 2,
+      "act_code": "Acto2",
+      "title_es": "Las tres chispas y la Campana de Tregua",
+      "title_en": "Three Sparks & the Bronze Truce Bell",
+      "comic_panel": "p10_p0",
+      "comic_anchor_y": 0.48,
+      "comic_anchor_x": 0.68,
+      "end_comic_panel": null,
+      "end_comic_anchor_y": null,
+      "end_comic_anchor_x": null,
+      "ts": 536.0,
+      "crop": [
+        0.08,
+        0.02,
+        0.92,
+        0.74
+      ],
+      "anchor": [
+        0.5,
+        0.45
+      ],
+      "erase_boxes": [],
+      "gamma": 1.16,
+      "strength": 0.36,
+      "control": 0.78,
+      "seed": 610210,
+      "scene_hint": "Nicholas beside roaring pine campfire speaking with bald Vault 111 traveler",
+      "end_ts": null,
+      "flow_mode": "Ingredients to Video",
+      "duration_gen_sec": 15,
+      "duration_reason_es": "Monólogo largo de Nicolás + entrega de la Campana de Tregua",
+      "credits": 120,
+      "ingredients": [
+        "char_nicholas_santa_medium.png",
+        "char_player_vault111.png"
+      ],
+      "speaker": "nicholas",
+      "line_es": "Lo que nos sostiene no es la magia: es cada mano tendida cuando nadie mira. Lleva mis notas y esta Campana de Tregua, y comprueba si aún hay bondad ahí abajo.",
+      "line_en": "What keeps us standing isn't magic—it's every hand reached out when nobody is watching. Take my notes and this Truce Bell, and see if kindness still breathes down there.",
+      "gameplay": null,
+      "cam_motion": "still_drift",
+      "sfx": "ney_truce_bell_48k.wav",
+      "sfx_offset_s": 5.5,
+      "lip_sync": false,
+      "notes_es": "",
+      "prompt": "High-budget theatrical 1990s graphic-novel cel-shaded animation blending winter wasteland solitude with warm golden holiday candlelight, crisp black ink outlines, painterly brushwork, subtle 35mm film grain, 24fps cinematic anime motion. CANONICAL IDENTITY LOCK: Use char_nicholas_santa.png strictly for Nicholas (Santa Claus)—wide jolly elderly man, voluminous snowy white beard and mustache, plush crimson red fur-trimmed Santa coat with wide black belt and gold buckle, red Santa hat with white fur trim, NEVER wearing glasses. CANONICAL IDENTITY LOCK: Match char_player_vault111.png / char_player_vault111_medium.png strictly for the Vault 111 traveler—completely bald shaved-head Black man with smooth bare scalp (ZERO hair, ZERO hat), thin neat dark mustache and light short trimmed chin beard, natural brown eyes, blue-and-yellow Vault 111 jumpsuit with crisp yellow '111' on back. Steady firelight two-shot among dark winter pines as white-bearded Nicholas in his crimson Santa coat speaks calmly and gestures gently toward the valley below while the bald Vault 111 traveler listens attentively. No spoken dialogue, no voiceover, no text, no subtitles, no UI or HUD overlays. Pure atmospheric ambient soundscape only."
+    },
+    {
+      "shot_id": "S11",
+      "act_num": 2,
+      "act_code": "Acto2",
+      "title_es": "Las vías oxidadas al anochecer",
+      "title_en": "Rusted Railroad Tracks at Dusk",
+      "comic_panel": "p11_p0",
+      "comic_anchor_y": 0.5,
+      "comic_anchor_x": 0.5,
+      "end_comic_panel": null,
+      "end_comic_anchor_y": null,
+      "end_comic_anchor_x": null,
+      "ts": 664.0,
+      "crop": [
+        0.08,
+        0.02,
+        0.92,
+        0.74
+      ],
+      "anchor": [
+        0.5,
+        0.45
+      ],
+      "erase_boxes": [],
+      "gamma": 1.16,
+      "strength": 0.36,
+      "control": 0.78,
+      "seed": 610211,
+      "scene_hint": "bald Vault 111 traveler walking along twilight tracks toward lamplit stand",
+      "end_ts": null,
+      "flow_mode": "Ingredients to Video",
+      "duration_gen_sec": 8,
+      "duration_reason_es": "Transición ágil de viaje por las vías",
+      "credits": 120,
+      "ingredients": [
+        "char_player_vault111_medium.png"
+      ],
+      "speaker": "nicholas",
+      "line_es": "La primera coordenada apuntaba al oeste, junto a unas vías muertas donde un solitario necrófago sostenía un puesto bajo un farol.",
+      "line_en": "The first mark led west beside dead railroad tracks, where a lone ghoul tended a humble wooden stall beneath a single lantern.",
+      "gameplay": null,
+      "cam_motion": "push_in",
+      "sfx": null,
+      "sfx_offset_s": 0.4,
+      "lip_sync": false,
+      "notes_es": "",
+      "prompt": "High-budget theatrical 1990s graphic-novel cel-shaded animation blending winter wasteland solitude with warm golden holiday candlelight, crisp black ink outlines, painterly brushwork, subtle 35mm film grain, 24fps cinematic anime motion. CANONICAL IDENTITY LOCK: Match char_player_vault111.png / char_player_vault111_medium.png strictly for the Vault 111 traveler—completely bald shaved-head Black man with smooth bare scalp (ZERO hair, ZERO hat), thin neat dark mustache and light short trimmed chin beard, natural brown eyes, blue-and-yellow Vault 111 jumpsuit with crisp yellow '111' on back. Smooth tracking follow shot from behind the bald Vault 111 traveler (showing crisp yellow 111 on back) walking steadily along frost-covered railroad tracks into chilly blue twilight. No spoken dialogue, no voiceover, no text, no subtitles, no UI or HUD overlays. Pure atmospheric ambient soundscape only."
+    },
+    {
+      "shot_id": "S12",
+      "act_num": 2,
+      "act_code": "Acto2",
+      "title_es": "Tomás y la bomba de agua averiada",
+      "title_en": "Thomas & the Broken Hand Pump",
+      "comic_panel": "p12_p1",
+      "comic_anchor_y": 0.48,
+      "comic_anchor_x": 0.5,
+      "end_comic_panel": null,
+      "end_comic_anchor_y": null,
+      "end_comic_anchor_x": null,
+      "ts": 736.0,
+      "crop": [
+        0.08,
+        0.02,
+        0.92,
+        0.74
+      ],
+      "anchor": [
+        0.5,
+        0.45
+      ],
+      "erase_boxes": [],
+      "gamma": 1.16,
+      "strength": 0.36,
+      "control": 0.78,
+      "seed": 610212,
+      "scene_hint": "scarred ghoul Thomas in tan coat speaking beside twilight stand with traveler",
+      "end_ts": null,
+      "flow_mode": "Ingredients to Video",
+      "duration_gen_sec": 12,
+      "duration_reason_es": "Ritmo narrativo estándar del diálogo/escena",
+      "credits": 120,
+      "ingredients": [
+        "char_thomas_ghoul.png",
+        "char_player_vault111_medium.png"
+      ],
+      "speaker": "thomas",
+      "line_es": "No te acerques si te asusta mi cara... Dejo agua limpia en la nevera para quien pase, pero la bomba lleva dos días rota.",
+      "line_en": "Don't step too close if this face bothers you... I leave clean water in that cooler for passersby, only the hand pump broke two days ago.",
+      "gameplay": {
+        "start_s": 706.0,
+        "dur_s": 6.5,
+        "label_es": "Chispa 1 · El puesto de Tomás",
+        "label_en": "Spark 1 · Thomas's Water Stand"
+      },
+      "cam_motion": "pan_left",
+      "sfx": null,
+      "sfx_offset_s": 0.4,
+      "lip_sync": true,
+      "notes_es": "",
+      "prompt": "High-budget theatrical 1990s graphic-novel cel-shaded animation blending winter wasteland solitude with warm golden holiday candlelight, crisp black ink outlines, painterly brushwork, subtle 35mm film grain, 24fps cinematic anime motion. CANONICAL IDENTITY LOCK: Match char_player_vault111.png / char_player_vault111_medium.png strictly for the Vault 111 traveler—completely bald shaved-head Black man with smooth bare scalp (ZERO hair, ZERO hat), thin neat dark mustache and light short trimmed chin beard, natural brown eyes, blue-and-yellow Vault 111 jumpsuit with crisp yellow '111' on back. CANONICAL IDENTITY LOCK: Match char_thomas_ghoul.png strictly for Thomas—authentic Fallout wasteland ghoul man with heavily scarred deeply wrinkled weathered gray-brown skin, sunken noseless ghoul nasal bridge, warm amber eyes, kind gentle expression, worn tan-brown trench coat over gray shirt (authentic Fallout ghoul, NOT a smooth-skinned human and NOT a bare white skeleton). Twilight medium shot beside Thomas's wooden roadside camp as scarred elderly ghoul Thomas in his tan coat speaks quietly with the bald Vault 111 traveler beside glowing oil lanterns and small campfire. Strictly NO burned-in subtitles, NO captions, NO text overlays, NO speech bubbles, NO UI or HUD overlays."
+    },
+    {
+      "shot_id": "S13",
+      "act_num": 2,
+      "act_code": "Acto2",
+      "title_es": "El agua vuelve a correr al alba",
+      "title_en": "Clean Water Flows Before Dawn",
+      "comic_panel": "p12_p0",
+      "comic_anchor_y": 0.45,
+      "comic_anchor_x": 0.5,
+      "end_comic_panel": null,
+      "end_comic_anchor_y": null,
+      "end_comic_anchor_x": null,
+      "ts": 728.0,
+      "crop": [
+        0.08,
+        0.02,
+        0.92,
+        0.74
+      ],
+      "anchor": [
+        0.5,
+        0.45
+      ],
+      "erase_boxes": [],
+      "gamma": 1.16,
+      "strength": 0.36,
+      "control": 0.78,
+      "seed": 610213,
+      "scene_hint": "bald Vault 111 traveler nodding calmly beside twilight pine trees",
+      "end_ts": null,
+      "flow_mode": "Ingredients to Video",
+      "duration_gen_sec": 12,
+      "duration_reason_es": "Ritmo narrativo estándar del diálogo/escena",
+      "credits": 120,
+      "ingredients": [
+        "char_player_vault111.png"
+      ],
+      "speaker": "thomas",
+      "line_es": "Sin pedir ni una sola chapa... Mientras corra el agua, volveré a llenar esta nevera cada mañana. Quizá mañana alguien tarde un segundo más en apretar el gatillo.",
+      "line_en": "Without asking a single cap... As long as water runs, I'll fill that cooler every dawn. Maybe tomorrow someone won't pull a trigger quite so fast.",
+      "gameplay": null,
+      "cam_motion": "pull_out",
+      "sfx": null,
+      "sfx_offset_s": 0.4,
+      "lip_sync": false,
+      "notes_es": "",
+      "prompt": "High-budget theatrical 1990s graphic-novel cel-shaded animation blending winter wasteland solitude with warm golden holiday candlelight, crisp black ink outlines, painterly brushwork, subtle 35mm film grain, 24fps cinematic anime motion. CANONICAL IDENTITY LOCK: Match char_player_vault111.png / char_player_vault111_medium.png strictly for the Vault 111 traveler—completely bald shaved-head Black man with smooth bare scalp (ZERO hair, ZERO hat), thin neat dark mustache and light short trimmed chin beard, natural brown eyes, blue-and-yellow Vault 111 jumpsuit with crisp yellow '111' on back. Twilight close-up beside the pine trees as the bald finely bearded Vault 111 traveler nods calmly with quiet resolve while chilly dusk wind moves the branches. No spoken dialogue, no voiceover, no text, no subtitles, no UI or HUD overlays. Pure atmospheric ambient soundscape only."
+    },
+    {
+      "shot_id": "S14",
+      "act_num": 2,
+      "act_code": "Acto2",
+      "title_es": "Una bufanda y un termo sobre la nevera",
+      "title_en": "A Wool Scarf & Thermos on the Cooler",
+      "comic_panel": "p12_p2",
+      "comic_anchor_y": 0.5,
+      "comic_anchor_x": 0.5,
+      "end_comic_panel": null,
+      "end_comic_anchor_y": null,
+      "end_comic_anchor_x": null,
+      "ts": 738.0,
+      "crop": [
+        0.08,
+        0.02,
+        0.92,
+        0.74
+      ],
+      "anchor": [
+        0.5,
+        0.45
+      ],
+      "erase_boxes": [],
+      "gamma": 1.16,
+      "strength": 0.36,
+      "control": 0.78,
+      "seed": 610214,
+      "scene_hint": "illuminated roadside water stand with glowing lantern and teal cooler at dusk",
+      "end_ts": null,
+      "flow_mode": "Ingredients to Video",
+      "duration_gen_sec": 10,
+      "duration_reason_es": "Respiro poético sobre el puesto iluminado",
+      "credits": 120,
+      "ingredients": [],
+      "speaker": "nicholas",
+      "line_es": "Deslizamos una bufanda tejida y un termo caliente junto a la tapa. A veces dar cuando no te sobra nada pesa más que toda la caridad del mundo.",
+      "line_en": "We tucked a knitted scarf and a warm thermos onto the lid. Giving when you have nothing to spare outweighs all the charity of wealth.",
+      "gameplay": null,
+      "cam_motion": "still_drift",
+      "sfx": "ney_sfx_hearth_swell.mp3",
+      "sfx_offset_s": 0.8,
+      "lip_sync": false,
+      "notes_es": "",
+      "prompt": "High-budget theatrical 1990s graphic-novel cel-shaded animation blending winter wasteland solitude with warm golden holiday candlelight, crisp black ink outlines, painterly brushwork, subtle 35mm film grain, 24fps cinematic anime motion. Quiet poetic drift: warm amber oil lantern glow softly illuminating Thomas's wooden roadside water stand, teal cooler, red hand pump, and twilight pine silhouettes beside the railroad tracks. No spoken dialogue, no voiceover, no text, no subtitles, no UI or HUD overlays. Pure atmospheric ambient soundscape only."
+    },
+    {
+      "shot_id": "S15",
+      "act_num": 2,
+      "act_code": "Acto2",
+      "title_es": "Camino al suroeste entre pinos helados",
+      "title_en": "Southwest Trail Through Frozen Pines",
+      "comic_panel": "p14_p0",
+      "comic_anchor_y": 0.5,
+      "comic_anchor_x": 0.5,
+      "end_comic_panel": null,
+      "end_comic_anchor_y": null,
+      "end_comic_anchor_x": null,
+      "ts": 924.0,
+      "crop": [
+        0.08,
+        0.02,
+        0.92,
+        0.74
+      ],
+      "anchor": [
+        0.5,
+        0.45
+      ],
+      "erase_boxes": [],
+      "gamma": 1.16,
+      "strength": 0.36,
+      "control": 0.78,
+      "seed": 610215,
+      "scene_hint": "bald Vault 111 traveler arriving at glowing woodland toy workshop at dusk",
+      "end_ts": null,
+      "flow_mode": "Ingredients to Video",
+      "duration_gen_sec": 8,
+      "duration_reason_es": "Transición corta de llegada al taller",
+      "credits": 120,
+      "ingredients": [
+        "char_player_vault111_medium.png",
+        "char_matthew_toymaker.png"
+      ],
+      "speaker": "nicholas",
+      "line_es": "Quedaba la segunda chispa al suroeste: un viejo carpintero que seguía arreglando sonrisas donde todos los demás solo buscaban munición.",
+      "line_en": "The second spark waited southwest: an old craftsman still mending smiles where everyone else scavenged only bullets.",
+      "gameplay": null,
+      "cam_motion": "pan_right",
+      "sfx": null,
+      "sfx_offset_s": 0.4,
+      "lip_sync": false,
+      "notes_es": "",
+      "prompt": "High-budget theatrical 1990s graphic-novel cel-shaded animation blending winter wasteland solitude with warm golden holiday candlelight, crisp black ink outlines, painterly brushwork, subtle 35mm film grain, 24fps cinematic anime motion. CANONICAL IDENTITY LOCK: Match char_player_vault111.png / char_player_vault111_medium.png strictly for the Vault 111 traveler—completely bald shaved-head Black man with smooth bare scalp (ZERO hair, ZERO hat), thin neat dark mustache and light short trimmed chin beard, natural brown eyes, blue-and-yellow Vault 111 jumpsuit with crisp yellow '111' on back. IDENTITY LOCK: Match char_matthew_toymaker.png for Matthew (gentle elderly toymaker with silver hair, round glasses, khaki jacket). Steady twilight arrival shot behind the bald Vault 111 traveler (showing crisp yellow 111 on back) approaching elderly Matthew's warm lamplit woodland workshop among winter pines. No spoken dialogue, no voiceover, no text, no subtitles, no UI or HUD overlays. Pure atmospheric ambient soundscape only."
+    }
+  ],
+  "summary": {
+    "shot_count": 7,
+    "keyframes_16x9": 7,
+    "gameplay_inserts": 1,
+    "total_flow_sec": 77,
+    "flow_credits": 840
+  }
+}

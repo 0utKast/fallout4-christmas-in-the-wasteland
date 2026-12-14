@@ -1,0 +1,480 @@
+{
+  "act_num": 4,
+  "meta": {
+    "code": "Acto4",
+    "en_code": "Act4",
+    "title_es": "ACTO IV · NAVIDAD EN DIAMOND CITY",
+    "title_en": "ACT IV · CHRISTMAS IN DIAMOND CITY",
+    "subtitle_es": "El Farol de la Esperanza y un yermo reconciliado",
+    "subtitle_en": "The Lantern of Hope & a Reconciled Wasteland",
+    "music_track": "03_NEY_Truce_And_Diamond_City_Miracle.mp3"
+  },
+  "video_main": "C:\\Users\\educa\\Documents\\Bandicam\\Fallout4 2026-12-13 07-58-47-613.mp4",
+  "comic_panels_dir": "C:\\proyectos_python\\Mods_Fallout\\navidad_en_el_yermo\\comic_production\\output_guarded\\panels",
+  "characters": [
+    {
+      "filename": "char_nicholas_santa.png",
+      "name": "Nicolás / Santa Claus (Primer Plano)",
+      "char_lock": "jolly elderly Santa Claus Nicholas with round warm cheeks, voluminous pure snowy white beard and mustache, NO glasses, crimson red fur-trimmed Santa cap and plush red coat",
+      "source_sheet": "C:\\proyectos_python\\Mods_Fallout\\navidad_en_el_yermo\\comic_production\\output_guarded\\00_CHARACTER_SHEETS\\char_nicholas_santa.png"
+    },
+    {
+      "filename": "char_nicholas_santa_medium.png",
+      "name": "Nicolás / Santa Claus (Plano Medio)",
+      "char_lock": "jolly wide Santa Claus Nicholas in plush crimson red fur-trimmed Santa coat, wide black leather belt, gold buckle, white fur trim, full snowy white beard, red Santa hat, no glasses",
+      "source_sheet": "C:\\proyectos_python\\Mods_Fallout\\navidad_en_el_yermo\\comic_production\\output_guarded\\panels\\p27_p0.jpg [0.00,0.06,0.48,0.39]"
+    },
+    {
+      "filename": "char_player_vault111.png",
+      "name": "Viajero del Refugio 111 (Primer Plano)",
+      "char_lock": "completely bald shaved-head Black man with smooth bare brown scalp (zero hair, zero sideburns), thin neat dark mustache and light short trimmed chin beard, natural brown eyes, blue-and-yellow Vault 111 jumpsuit collar",
+      "source_sheet": "C:\\proyectos_python\\Mods_Fallout\\navidad_en_el_yermo\\comic_production\\output_guarded\\panels\\p18_p0.jpg [0.00,0.00,0.50,1.00]"
+    },
+    {
+      "filename": "char_player_vault111_medium.png",
+      "name": "Viajero del Refugio 111 (Plano Medio / Espalda 111)",
+      "char_lock": "completely bald shaved-head Black Vault 111 survivor seen in blue-and-yellow Vault jumpsuit with crisp yellow 111 emblem on back and wrist Pip-Boy, no hair, no hat",
+      "source_sheet": "C:\\proyectos_python\\Mods_Fallout\\navidad_en_el_yermo\\comic_production\\output_guarded\\00_CHARACTER_SHEETS\\char_player_vault111_medium.png"
+    },
+    {
+      "filename": "char_clara_buci.png",
+      "name": "Clara Buci (Sótano 104.7 MHz)",
+      "char_lock": "young woman Clara Buci with neat short auburn-brown hair, olive-tan wasteland jacket over light knit scarf",
+      "source_sheet": "C:\\proyectos_python\\Mods_Fallout\\navidad_en_el_yermo\\comic_production\\output_guarded\\00_CHARACTER_SHEETS\\char_clara_buci.png"
+    },
+    {
+      "filename": "char_thomas_ghoul.png",
+      "name": "Tomás (Auténtico Ghoul · Puesto de Agua)",
+      "char_lock": "authentic scarred elderly Fallout wasteland ghoul man Thomas with deeply wrinkled weathered gray-brown skin, sunken noseless ghoul nasal bridge, warm amber eyes, kind gentle expression, worn tan-brown trench coat",
+      "source_sheet": "C:\\proyectos_python\\Mods_Fallout\\navidad_en_el_yermo\\corto_animado_production\\03_CLIPS_FLOW_4K\\S12_4k.mp4 @ t=3.00s [100,40,1540,1480]"
+    },
+    {
+      "filename": "char_matthew_toymaker.png",
+      "name": "Mateo el Juguetero",
+      "char_lock": "gentle elderly toymaker Matthew with neat silver-gray hair, round eyeglasses, khaki-olive jacket over yellow shirt",
+      "source_sheet": "C:\\proyectos_python\\Mods_Fallout\\navidad_en_el_yermo\\comic_production\\output_guarded\\00_CHARACTER_SHEETS\\char_matthew_toymaker.png"
+    },
+    {
+      "filename": "char_caleb_raider.png",
+      "name": "Caleb (Saqueador en Tregua)",
+      "char_lock": "hardened wasteland leader Caleb with receding dark hair, beard stubble, worn tan duster coat over dark shirt",
+      "source_sheet": "C:\\proyectos_python\\Mods_Fallout\\navidad_en_el_yermo\\comic_production\\output_guarded\\00_CHARACTER_SHEETS\\char_caleb_raider.png"
+    },
+    {
+      "filename": "char_martha_caravan.png",
+      "name": "Marta (Jefa de Caravana)",
+      "char_lock": "weathered caravan leader Martha wearing olive knit cap inside golden-tan desert hood and scarf",
+      "source_sheet": "C:\\proyectos_python\\Mods_Fallout\\navidad_en_el_yermo\\comic_production\\output_guarded\\00_CHARACTER_SHEETS\\char_martha_caravan.png"
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "S25",
+      "act_num": 4,
+      "act_code": "Acto4",
+      "title_es": "Rumbo a la joya verde de Boston",
+      "title_en": "The Road South to Diamond City",
+      "comic_panel": "p23_p0",
+      "comic_anchor_y": 0.5,
+      "comic_anchor_x": 0.5,
+      "end_comic_panel": null,
+      "end_comic_anchor_y": null,
+      "end_comic_anchor_x": null,
+      "ts": 1488.0,
+      "crop": [
+        0.08,
+        0.02,
+        0.92,
+        0.74
+      ],
+      "anchor": [
+        0.5,
+        0.45
+      ],
+      "erase_boxes": [],
+      "gamma": 1.16,
+      "strength": 0.36,
+      "control": 0.78,
+      "seed": 610425,
+      "scene_hint": "glowing green Pip-Boy map locked onto Diamond City Market gate",
+      "end_ts": null,
+      "flow_mode": "Ingredients to Video",
+      "duration_gen_sec": 8,
+      "duration_reason_es": "Inserto rápido de navegación Pip-Boy",
+      "credits": 120,
+      "ingredients": [],
+      "speaker": "nicholas",
+      "line_es": "El camino más frío de Boston nunca pareció tan cercano. Quien enciende una chispa en el barro acaba despertando toda una ciudad.",
+      "line_en": "The coldest road across Boston had never felt closer. Whoever kindles one spark in the mud wakes an entire city.",
+      "gameplay": null,
+      "cam_motion": "push_in",
+      "sfx": null,
+      "sfx_offset_s": 0.4,
+      "lip_sync": false,
+      "notes_es": "",
+      "prompt": "High-budget theatrical 1990s graphic-novel cel-shaded animation blending winter wasteland solitude with warm golden holiday candlelight, crisp black ink outlines, painterly brushwork, subtle 35mm film grain, 24fps cinematic anime motion. Subtle steady push-in on the glowing retro green Pip-Boy wasteland navigation screen pulsing softly onto the Diamond City market icon. No spoken dialogue, no voiceover, no text, no subtitles, no UI or HUD overlays. Pure atmospheric ambient soundscape only."
+    },
+    {
+      "shot_id": "S26",
+      "act_num": 4,
+      "act_code": "Acto4",
+      "title_es": "Diamond City engalanada de Navidad",
+      "title_en": "Diamond City Transformed with Garlands",
+      "comic_panel": "p24_p0",
+      "comic_anchor_y": 0.52,
+      "comic_anchor_x": 0.5,
+      "end_comic_panel": null,
+      "end_comic_anchor_y": null,
+      "end_comic_anchor_x": null,
+      "ts": 1522.0,
+      "crop": [
+        0.08,
+        0.02,
+        0.92,
+        0.74
+      ],
+      "anchor": [
+        0.5,
+        0.45
+      ],
+      "erase_boxes": [],
+      "gamma": 1.16,
+      "strength": 0.36,
+      "control": 0.78,
+      "seed": 610426,
+      "scene_hint": "Diamond City square adorned with Christmas string lights garlands and tree",
+      "end_ts": null,
+      "flow_mode": "Ingredients to Video",
+      "duration_gen_sec": 12,
+      "duration_reason_es": "Ritmo narrativo estándar del diálogo/escena",
+      "credits": 120,
+      "ingredients": [
+        "char_player_vault111_medium.png"
+      ],
+      "speaker": "player",
+      "line_es": "Mira los muros del estadio... ¡Están cubiertos de guirnaldas y luces! Hoy Diamond City no es una fortaleza triste: hoy vuelve a ser hogar.",
+      "line_en": "Look at the stadium walls... They're wrapped in garlands and lights! Tonight Diamond City is no grim fortress—tonight it feels like home.",
+      "gameplay": {
+        "start_s": 1528.0,
+        "dur_s": 6.5,
+        "label_es": "Llegada a Diamond City",
+        "label_en": "Entering Diamond City"
+      },
+      "cam_motion": "pan_right",
+      "sfx": "ney_sfx_miracle_swell.mp3",
+      "sfx_offset_s": 0.4,
+      "lip_sync": false,
+      "notes_es": "",
+      "prompt": "High-budget theatrical 1990s graphic-novel cel-shaded animation blending winter wasteland solitude with warm golden holiday candlelight, crisp black ink outlines, painterly brushwork, subtle 35mm film grain, 24fps cinematic anime motion. CANONICAL IDENTITY LOCK: Match char_player_vault111.png / char_player_vault111_medium.png strictly for the Vault 111 traveler—completely bald shaved-head Black man with smooth bare scalp (ZERO hair, ZERO hat), thin neat dark mustache and light short trimmed chin beard, natural brown eyes, blue-and-yellow Vault 111 jumpsuit with crisp yellow '111' on back. Sweeping theatrical reveal across the festive Diamond City market square transformed with colorful Christmas string lights, decorated evergreen trees, red awnings, and the bald Vault 111 traveler (111 on back) admiring the scene. No spoken dialogue, no voiceover, no text, no subtitles, no UI or HUD overlays. Pure atmospheric ambient soundscape only."
+    },
+    {
+      "shot_id": "S27",
+      "act_num": 4,
+      "act_code": "Acto4",
+      "title_es": "Clara escucha la nana de su madre en la plaza",
+      "title_en": "Clara Hears Her Mother's Carol in the Square",
+      "comic_panel": "p23_p3",
+      "comic_anchor_y": 0.46,
+      "comic_anchor_x": 0.5,
+      "end_comic_panel": null,
+      "end_comic_anchor_y": null,
+      "end_comic_anchor_x": null,
+      "ts": 1540.0,
+      "crop": [
+        0.08,
+        0.02,
+        0.92,
+        0.74
+      ],
+      "anchor": [
+        0.5,
+        0.45
+      ],
+      "erase_boxes": [],
+      "gamma": 1.16,
+      "strength": 0.36,
+      "control": 0.78,
+      "seed": 610427,
+      "scene_hint": "Clara Buci smiling joyfully by red FALLON'S sign facing bald Vault 111 traveler",
+      "end_ts": null,
+      "flow_mode": "Ingredients to Video",
+      "duration_gen_sec": 12,
+      "duration_reason_es": "Ritmo narrativo estándar del diálogo/escena",
+      "credits": 120,
+      "ingredients": [
+        "char_clara_buci.png",
+        "char_player_vault111_medium.png"
+      ],
+      "speaker": "clara",
+      "line_es": "De niña creía que «muchos regalos» eran paquetes solo para mí... ¡y nos ha traído la Navidad a toda la ciudad! Es la canción de mi madre.",
+      "line_en": "As a child I thought 'lots of gifts' meant parcels just for me... yet he brought Christmas to a whole city! It's our exact song.",
+      "gameplay": null,
+      "cam_motion": "push_in",
+      "sfx": null,
+      "sfx_offset_s": 0.4,
+      "lip_sync": true,
+      "notes_es": "",
+      "prompt": "High-budget theatrical 1990s graphic-novel cel-shaded animation blending winter wasteland solitude with warm golden holiday candlelight, crisp black ink outlines, painterly brushwork, subtle 35mm film grain, 24fps cinematic anime motion. CANONICAL IDENTITY LOCK: Match char_player_vault111.png / char_player_vault111_medium.png strictly for the Vault 111 traveler—completely bald shaved-head Black man with smooth bare scalp (ZERO hair, ZERO hat), thin neat dark mustache and light short trimmed chin beard, natural brown eyes, blue-and-yellow Vault 111 jumpsuit with crisp yellow '111' on back. IDENTITY LOCK: Match char_clara_buci.png for Clara Buci (young woman, short neat auburn-brown hair, olive-tan jacket and light scarf). Sunlit medium shot in festive Diamond City beside the crimson FALLON'S sign as young auburn-haired Clara Buci beams joyfully facing the bald Vault 111 traveler (111 on back) while warm holiday music echoes overhead. Strictly NO burned-in subtitles, NO captions, NO text overlays, NO speech bubbles, NO UI or HUD overlays."
+    },
+    {
+      "shot_id": "S28",
+      "act_num": 4,
+      "act_code": "Acto4",
+      "title_es": "Nicolás y el Farol de la Esperanza",
+      "title_en": "Nicholas & the Lantern of Hope",
+      "comic_panel": "p25_p0",
+      "comic_anchor_y": 0.46,
+      "comic_anchor_x": 0.58,
+      "end_comic_panel": null,
+      "end_comic_anchor_y": null,
+      "end_comic_anchor_x": null,
+      "ts": 1588.0,
+      "crop": [
+        0.08,
+        0.02,
+        0.92,
+        0.74
+      ],
+      "anchor": [
+        0.5,
+        0.45
+      ],
+      "erase_boxes": [],
+      "gamma": 1.16,
+      "strength": 0.36,
+      "control": 0.78,
+      "seed": 610428,
+      "scene_hint": "white-bearded Nicholas Santa smiling warmly beneath market lanterns",
+      "end_ts": null,
+      "flow_mode": "Ingredients to Video",
+      "duration_gen_sec": 15,
+      "duration_reason_es": "Clímax emocional: entrega del Farol de la Esperanza",
+      "credits": 120,
+      "ingredients": [
+        "char_nicholas_santa.png"
+      ],
+      "speaker": "nicholas",
+      "line_es": "Solo quedabas tú, viajero. Tener esperanza es atreverse a encender una luz en la oscuridad. Dejo este Farol junto al árbol para tus propios asentamientos.",
+      "line_en": "Only you remained, traveler. Having hope means being brave enough to kindle a light inside the dark. Keep this Lantern—a warm flame for your own settlements.",
+      "gameplay": {
+        "start_s": 1586.0,
+        "dur_s": 7.0,
+        "label_es": "Farol de la Esperanza en la plaza",
+        "label_en": "Lantern of Hope · Holiday Miracle"
+      },
+      "cam_motion": "push_in",
+      "sfx": null,
+      "sfx_offset_s": 0.4,
+      "lip_sync": true,
+      "notes_es": "",
+      "prompt": "High-budget theatrical 1990s graphic-novel cel-shaded animation blending winter wasteland solitude with warm golden holiday candlelight, crisp black ink outlines, painterly brushwork, subtle 35mm film grain, 24fps cinematic anime motion. CANONICAL IDENTITY LOCK: Use char_nicholas_santa.png strictly for Nicholas (Santa Claus)—wide jolly elderly man, voluminous snowy white beard and mustache, plush crimson red fur-trimmed Santa coat with wide black belt and gold buckle, red Santa hat with white fur trim, NEVER wearing glasses. Radiant sunlit close-up beneath colorful market lanterns as white-bearded Santa Claus Nicholas in his crimson fur hat and velvet coat beams warmly and speaks heartfelt words to the traveler. Strictly NO burned-in subtitles, NO captions, NO text overlays, NO speech bubbles, NO UI or HUD overlays."
+    },
+    {
+      "shot_id": "S29",
+      "act_num": 4,
+      "act_code": "Acto4",
+      "title_es": "Mateo, Tomás y los guardias sonriendo",
+      "title_en": "Matthew, Thomas & Smiling Stadium Guards",
+      "comic_panel": "p26_p2",
+      "comic_anchor_y": 0.48,
+      "comic_anchor_x": 0.35,
+      "end_comic_panel": null,
+      "end_comic_anchor_y": null,
+      "end_comic_anchor_x": null,
+      "ts": 1636.0,
+      "crop": [
+        0.08,
+        0.02,
+        0.92,
+        0.74
+      ],
+      "anchor": [
+        0.5,
+        0.45
+      ],
+      "erase_boxes": [],
+      "gamma": 1.16,
+      "strength": 0.36,
+      "control": 0.78,
+      "seed": 610429,
+      "scene_hint": "Nicholas guard bald Vault 111 traveler and authentic ghoul Thomas seated peacefully in Diamond City",
+      "end_ts": null,
+      "flow_mode": "Ingredients to Video",
+      "duration_gen_sec": 12,
+      "duration_reason_es": "Ritmo narrativo estándar del diálogo/escena",
+      "credits": 120,
+      "ingredients": [
+        "char_thomas_ghoul.png"
+      ],
+      "speaker": "thomas",
+      "line_es": "¡Felices fiestas! Hoy hasta los guardias saludan con una sonrisa... y la caja de música sigue sonando limpia bajo el mismo cielo.",
+      "line_en": "Happy holidays! Even the stadium guards are smiling today... and Matthew's music box plays clear under the same winter sky.",
+      "gameplay": null,
+      "cam_motion": "pan_left",
+      "sfx": null,
+      "sfx_offset_s": 0.4,
+      "lip_sync": false,
+      "notes_es": "Subir SOLO 2 imágenes a Flow (S29.png + char_thomas_ghoul.png) para evitar sangrado de la barba blanca de Santa sobre el Viajero.",
+      "prompt": "High-budget theatrical 1990s graphic-novel cel-shaded animation blending winter wasteland solitude with warm golden holiday candlelight, crisp black ink outlines, painterly brushwork, subtle 35mm film grain, 24fps cinematic anime motion. CANONICAL IDENTITY LOCK: Match char_thomas_ghoul.png strictly for Thomas—authentic Fallout wasteland ghoul man with heavily scarred deeply wrinkled weathered gray-brown skin, sunken noseless ghoul nasal bridge, warm amber eyes, kind gentle expression, worn tan-brown trench coat over gray shirt (authentic Fallout ghoul, NOT a smooth-skinned human and NOT a bare white skeleton). STRICT CHARACTER SEPARATION BY POSITION IN THIS SHOT: (1) FAR LEFT ONLY: the elderly Santa Claus in crimson fur-trimmed coat already in the frame smiles warmly (ONLY Santa on the far left has a white beard). (2) CENTER-LEFT: the Diamond City stadium guard in padded catcher armor nods happily. (3) CENTER-RIGHT FOREGROUND: the bald shaved-head Black Vault 111 traveler in the blue-and-yellow '111' jumpsuit stays seen from behind / rear three-quarter angle facing the bench (ZERO white beard, ZERO white hair, smooth dark shaved head, never turning into an old bearded man). (4) FAR RIGHT ON THE WOODEN BENCH: strictly apply the uploaded reference portrait char_thomas_ghoul.png to the man seated on the wooden bench—authentic Fallout wasteland ghoul Thomas with deeply wrinkled scarred gray-brown ghoul skin, sunken noseless Fallout ghoul nasal cavity, warm amber eyes, kind gentle smile, worn tan-brown coat—gesturing warmly and chatting cheerfully. Gentle slow cinematic camera drift right across the sunlit plaza, floating holiday dust motes, joyful peaceful ambiance. No spoken dialogue, no voiceover, no text, no subtitles, no UI or HUD overlays. Pure atmospheric ambient soundscape only."
+    },
+    {
+      "shot_id": "S30",
+      "act_num": 4,
+      "act_code": "Acto4",
+      "title_es": "Todos los hilos bajo el mismo techo",
+      "title_en": "Every Quiet Thread Under One Roof",
+      "comic_panel": "p26_p1",
+      "comic_anchor_y": 0.48,
+      "comic_anchor_x": 0.5,
+      "end_comic_panel": null,
+      "end_comic_anchor_y": null,
+      "end_comic_anchor_x": null,
+      "ts": 1624.0,
+      "crop": [
+        0.08,
+        0.02,
+        0.92,
+        0.74
+      ],
+      "anchor": [
+        0.5,
+        0.45
+      ],
+      "erase_boxes": [],
+      "gamma": 1.16,
+      "strength": 0.36,
+      "control": 0.78,
+      "seed": 610430,
+      "scene_hint": "Matthew, Vault 111 traveler, Eyebot and guards sharing peaceful festive boardwalk",
+      "end_ts": null,
+      "flow_mode": "Ingredients to Video",
+      "duration_gen_sec": 15,
+      "duration_reason_es": "Monólogo recopilatorio de las 3 chispas en la plaza",
+      "credits": 120,
+      "ingredients": [
+        "char_matthew_toymaker.png",
+        "char_player_vault111_medium.png"
+      ],
+      "speaker": "nicholas",
+      "line_es": "Todo empezó con una cinta gastada, siguió con agua limpia al alba, una nana reparada entre chatarra y dos enemigos bajando el rifle antes de matar.",
+      "line_en": "It all began with one worn cassette, continued with clean water at dawn, a lullaby mended out of scrap, and two enemies lowering their rifles before sunrise.",
+      "gameplay": null,
+      "cam_motion": "still_drift",
+      "sfx": null,
+      "sfx_offset_s": 0.4,
+      "lip_sync": false,
+      "notes_es": "",
+      "prompt": "High-budget theatrical 1990s graphic-novel cel-shaded animation blending winter wasteland solitude with warm golden holiday candlelight, crisp black ink outlines, painterly brushwork, subtle 35mm film grain, 24fps cinematic anime motion. CANONICAL IDENTITY LOCK: Match char_player_vault111.png / char_player_vault111_medium.png strictly for the Vault 111 traveler—completely bald shaved-head Black man with smooth bare scalp (ZERO hair, ZERO hat), thin neat dark mustache and light short trimmed chin beard, natural brown eyes, blue-and-yellow Vault 111 jumpsuit with crisp yellow '111' on back. IDENTITY LOCK: Match char_matthew_toymaker.png for Matthew (gentle elderly toymaker with silver hair, round glasses, khaki jacket). Steady warm stroll along the bustling sunlit Diamond City boardwalk featuring silver-haired bespectacled Matthew, the bald Vault 111 traveler, floating Eyebot, and stadium security smiling beneath colorful holiday garlands. No spoken dialogue, no voiceover, no text, no subtitles, no UI or HUD overlays. Pure atmospheric ambient soundscape only."
+    },
+    {
+      "shot_id": "S31",
+      "act_num": 4,
+      "act_code": "Acto4",
+      "title_es": "¿Qué harás cuando pase el invierno, Nicolás?",
+      "title_en": "What Will You Do When Winter Passes?",
+      "comic_panel": "p30_p2",
+      "comic_anchor_y": 0.46,
+      "comic_anchor_x": 0.08,
+      "end_comic_panel": null,
+      "end_comic_anchor_y": null,
+      "end_comic_anchor_x": null,
+      "ts": 1714.0,
+      "crop": [
+        0.08,
+        0.02,
+        0.92,
+        0.74
+      ],
+      "anchor": [
+        0.5,
+        0.45
+      ],
+      "erase_boxes": [],
+      "gamma": 1.16,
+      "strength": 0.36,
+      "control": 0.78,
+      "seed": 610431,
+      "scene_hint": "white-bearded Nicholas and bald Vault 111 traveler standing warmly in sunlit square",
+      "end_ts": null,
+      "flow_mode": "Ingredients to Video",
+      "duration_gen_sec": 12,
+      "duration_reason_es": "Ritmo narrativo estándar del diálogo/escena",
+      "credits": 120,
+      "ingredients": [
+        "char_nicholas_santa_medium.png",
+        "char_player_vault111.png"
+      ],
+      "speaker": "nicholas",
+      "line_es": "Me preguntaron qué haría cuando pase el invierno... Seguir buscando chispas. Mientras alguien encienda una luz en el Yermo, nunca estaré lejos.",
+      "line_en": "They asked what I'll do once winter passes... Keep looking for sparks. As long as someone kindles a light in the Wasteland, I'm never far.",
+      "gameplay": {
+        "start_s": 1708.0,
+        "dur_s": 7.5,
+        "label_es": "Epílogo en Diamond City",
+        "label_en": "Diamond City Epilogue"
+      },
+      "cam_motion": "pull_out",
+      "sfx": null,
+      "sfx_offset_s": 0.4,
+      "lip_sync": false,
+      "notes_es": "",
+      "prompt": "High-budget theatrical 1990s graphic-novel cel-shaded animation blending winter wasteland solitude with warm golden holiday candlelight, crisp black ink outlines, painterly brushwork, subtle 35mm film grain, 24fps cinematic anime motion. CANONICAL IDENTITY LOCK: Use char_nicholas_santa.png strictly for Nicholas (Santa Claus)—wide jolly elderly man, voluminous snowy white beard and mustache, plush crimson red fur-trimmed Santa coat with wide black belt and gold buckle, red Santa hat with white fur trim, NEVER wearing glasses. CANONICAL IDENTITY LOCK: Match char_player_vault111.png / char_player_vault111_medium.png strictly for the Vault 111 traveler—completely bald shaved-head Black man with smooth bare scalp (ZERO hair, ZERO hat), thin neat dark mustache and light short trimmed chin beard, natural brown eyes, blue-and-yellow Vault 111 jumpsuit with crisp yellow '111' on back. Heartfelt closing two-shot in sunlit Diamond City market as jolly white-bearded Nicholas in his crimson Santa coat stands beside the bald finely bearded Vault 111 traveler and holiday townsfolk near the glowing Christmas tree. No spoken dialogue, no voiceover, no text, no subtitles, no UI or HUD overlays. Pure atmospheric ambient soundscape only."
+    },
+    {
+      "shot_id": "S32",
+      "act_num": 4,
+      "act_code": "Acto4",
+      "title_es": "Feliz Navidad, viajero",
+      "title_en": "Merry Christmas, Traveler",
+      "comic_panel": "p31_p0",
+      "comic_anchor_y": 0.45,
+      "comic_anchor_x": 0.5,
+      "end_comic_panel": null,
+      "end_comic_anchor_y": null,
+      "end_comic_anchor_x": null,
+      "ts": 1720.0,
+      "crop": [
+        0.08,
+        0.02,
+        0.92,
+        0.74
+      ],
+      "anchor": [
+        0.5,
+        0.45
+      ],
+      "erase_boxes": [],
+      "gamma": 1.16,
+      "strength": 0.36,
+      "control": 0.78,
+      "seed": 610432,
+      "scene_hint": "white-bearded Nicholas and bald finely bearded Vault 111 traveler beside radiant Christmas tree",
+      "end_ts": null,
+      "flow_mode": "Ingredients to Video",
+      "duration_gen_sec": 15,
+      "duration_reason_es": "Cierre triunfal + saludo final y fundido",
+      "credits": 120,
+      "ingredients": [
+        "char_nicholas_santa.png",
+        "char_player_vault111.png"
+      ],
+      "speaker": "nicholas",
+      "line_es": "Gracias por recordarme que no llegué demasiado tarde. Feliz Navidad, viajero. Nunca dejes que se apague tu luz.",
+      "line_en": "Thank you for reminding me I was not too late. Merry Christmas, traveler. Never let your light go out.",
+      "gameplay": null,
+      "cam_motion": "pull_out",
+      "sfx": "ney_sfx_miracle_swell.mp3",
+      "sfx_offset_s": 0.3,
+      "lip_sync": true,
+      "notes_es": "",
+      "prompt": "High-budget theatrical 1990s graphic-novel cel-shaded animation blending winter wasteland solitude with warm golden holiday candlelight, crisp black ink outlines, painterly brushwork, subtle 35mm film grain, 24fps cinematic anime motion. CANONICAL IDENTITY LOCK: Use char_nicholas_santa.png strictly for Nicholas (Santa Claus)—wide jolly elderly man, voluminous snowy white beard and mustache, plush crimson red fur-trimmed Santa coat with wide black belt and gold buckle, red Santa hat with white fur trim, NEVER wearing glasses. CANONICAL IDENTITY LOCK: Match char_player_vault111.png / char_player_vault111_medium.png strictly for the Vault 111 traveler—completely bald shaved-head Black man with smooth bare scalp (ZERO hair, ZERO hat), thin neat dark mustache and light short trimmed chin beard, natural brown eyes, blue-and-yellow Vault 111 jumpsuit with crisp yellow '111' on back. Final triumphant slow pull-back beneath the glowing decorated Diamond City Christmas tree and sunlit red canopies as white-bearded Nicholas in his crimson coat speaks his warm farewell beside the bald finely bearded Vault 111 traveler while soft golden snow sparkles descend. Strictly NO burned-in subtitles, NO captions, NO text overlays, NO speech bubbles, NO UI or HUD overlays."
+    }
+  ],
+  "summary": {
+    "shot_count": 8,
+    "keyframes_16x9": 8,
+    "gameplay_inserts": 3,
+    "total_flow_sec": 101,
+    "flow_credits": 960
+  }
+}

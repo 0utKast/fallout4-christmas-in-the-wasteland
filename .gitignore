@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.bak
+*.tmp
+.DS_Store
+Thumbs.db
+youtube_upload_result_*.json

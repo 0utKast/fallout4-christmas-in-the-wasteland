@@ -1,0 +1,478 @@
+{
+  "act_num": 1,
+  "meta": {
+    "code": "Acto1",
+    "en_code": "Act1",
+    "title_es": "ACTO I · LA SEÑAL DE INVIERNO Y EL SÓTANO",
+    "title_en": "ACT I · THE WINTER SIGNAL & THE CELLAR",
+    "subtitle_es": "104.7 MHz · Chestnut Hillock y la cinta de una madre",
+    "subtitle_en": "104.7 MHz · Chestnut Hillock & a Mother's Cassette",
+    "music_track": "01_NEY_Winter_Signal_And_Hope.mp3"
+  },
+  "video_main": "C:\\Users\\educa\\Documents\\Bandicam\\Fallout4 2026-12-13 07-58-47-613.mp4",
+  "comic_panels_dir": "C:\\proyectos_python\\Mods_Fallout\\navidad_en_el_yermo\\comic_production\\output_guarded\\panels",
+  "characters": [
+    {
+      "filename": "char_nicholas_santa.png",
+      "name": "Nicolás / Santa Claus (Primer Plano)",
+      "char_lock": "jolly elderly Santa Claus Nicholas with round warm cheeks, voluminous pure snowy white beard and mustache, NO glasses, crimson red fur-trimmed Santa cap and plush red coat",
+      "source_sheet": "C:\\proyectos_python\\Mods_Fallout\\navidad_en_el_yermo\\comic_production\\output_guarded\\00_CHARACTER_SHEETS\\char_nicholas_santa.png"
+    },
+    {
+      "filename": "char_nicholas_santa_medium.png",
+      "name": "Nicolás / Santa Claus (Plano Medio)",
+      "char_lock": "jolly wide Santa Claus Nicholas in plush crimson red fur-trimmed Santa coat, wide black leather belt, gold buckle, white fur trim, full snowy white beard, red Santa hat, no glasses",
+      "source_sheet": "C:\\proyectos_python\\Mods_Fallout\\navidad_en_el_yermo\\comic_production\\output_guarded\\panels\\p27_p0.jpg [0.00,0.06,0.48,0.39]"
+    },
+    {
+      "filename": "char_player_vault111.png",
+      "name": "Viajero del Refugio 111 (Primer Plano)",
+      "char_lock": "completely bald shaved-head Black man with smooth bare brown scalp (zero hair, zero sideburns), thin neat dark mustache and light short trimmed chin beard, natural brown eyes, blue-and-yellow Vault 111 jumpsuit collar",
+      "source_sheet": "C:\\proyectos_python\\Mods_Fallout\\navidad_en_el_yermo\\comic_production\\output_guarded\\panels\\p18_p0.jpg [0.00,0.00,0.50,1.00]"
+    },
+    {
+      "filename": "char_player_vault111_medium.png",
+      "name": "Viajero del Refugio 111 (Plano Medio / Espalda 111)",
+      "char_lock": "completely bald shaved-head Black Vault 111 survivor seen in blue-and-yellow Vault jumpsuit with crisp yellow 111 emblem on back and wrist Pip-Boy, no hair, no hat",
+      "source_sheet": "C:\\proyectos_python\\Mods_Fallout\\navidad_en_el_yermo\\comic_production\\output_guarded\\00_CHARACTER_SHEETS\\char_player_vault111_medium.png"
+    },
+    {
+      "filename": "char_clara_buci.png",
+      "name": "Clara Buci (Sótano 104.7 MHz)",
+      "char_lock": "young woman Clara Buci with neat short auburn-brown hair, olive-tan wasteland jacket over light knit scarf",
+      "source_sheet": "C:\\proyectos_python\\Mods_Fallout\\navidad_en_el_yermo\\comic_production\\output_guarded\\00_CHARACTER_SHEETS\\char_clara_buci.png"
+    },
+    {
+      "filename": "char_thomas_ghoul.png",
+      "name": "Tomás (Auténtico Ghoul · Puesto de Agua)",
+      "char_lock": "authentic scarred elderly Fallout wasteland ghoul man Thomas with deeply wrinkled weathered gray-brown skin, sunken noseless ghoul nasal bridge, warm amber eyes, kind gentle expression, worn tan-brown trench coat",
+      "source_sheet": "C:\\proyectos_python\\Mods_Fallout\\navidad_en_el_yermo\\corto_animado_production\\03_CLIPS_FLOW_4K\\S12_4k.mp4 @ t=3.00s [100,40,1540,1480]"
+    },
+    {
+      "filename": "char_matthew_toymaker.png",
+      "name": "Mateo el Juguetero",
+      "char_lock": "gentle elderly toymaker Matthew with neat silver-gray hair, round eyeglasses, khaki-olive jacket over yellow shirt",
+      "source_sheet": "C:\\proyectos_python\\Mods_Fallout\\navidad_en_el_yermo\\comic_production\\output_guarded\\00_CHARACTER_SHEETS\\char_matthew_toymaker.png"
+    },
+    {
+      "filename": "char_caleb_raider.png",
+      "name": "Caleb (Saqueador en Tregua)",
+      "char_lock": "hardened wasteland leader Caleb with receding dark hair, beard stubble, worn tan duster coat over dark shirt",
+      "source_sheet": "C:\\proyectos_python\\Mods_Fallout\\navidad_en_el_yermo\\comic_production\\output_guarded\\00_CHARACTER_SHEETS\\char_caleb_raider.png"
+    },
+    {
+      "filename": "char_martha_caravan.png",
+      "name": "Marta (Jefa de Caravana)",
+      "char_lock": "weathered caravan leader Martha wearing olive knit cap inside golden-tan desert hood and scarf",
+      "source_sheet": "C:\\proyectos_python\\Mods_Fallout\\navidad_en_el_yermo\\comic_production\\output_guarded\\00_CHARACTER_SHEETS\\char_martha_caravan.png"
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "S01",
+      "act_num": 1,
+      "act_code": "Acto1",
+      "title_es": "Sanctuary bajo la escarcha y la radio olvidada",
+      "title_en": "Frostbound Sanctuary & the Forgotten Frequency",
+      "comic_panel": "p03_p0",
+      "comic_anchor_y": 0.58,
+      "comic_anchor_x": 0.5,
+      "end_comic_panel": null,
+      "end_comic_anchor_y": null,
+      "end_comic_anchor_x": null,
+      "ts": 28.0,
+      "crop": [
+        0.08,
+        0.02,
+        0.92,
+        0.74
+      ],
+      "anchor": [
+        0.5,
+        0.45
+      ],
+      "erase_boxes": [],
+      "gamma": 1.16,
+      "strength": 0.36,
+      "control": 0.78,
+      "seed": 610101,
+      "scene_hint": "desolate frozen ruined Sanctuary Hills street overcast cold winter dawn wide shot",
+      "end_ts": null,
+      "flow_mode": "Ingredients to Video",
+      "duration_gen_sec": 12,
+      "duration_reason_es": "Ritmo narrativo estándar del diálogo/escena",
+      "credits": 120,
+      "ingredients": [
+        "char_player_vault111_medium.png"
+      ],
+      "speaker": "nicholas",
+      "line_es": "Hace doscientos años que las bombas apagaron la nieve. Creí que nadie en la Commonwealth volvería a cantar en diciembre.",
+      "line_en": "Two centuries after the bombs buried winter in ash, I believed nobody in the Commonwealth would ever sing in December again.",
+      "gameplay": null,
+      "cam_motion": "push_in",
+      "sfx": null,
+      "sfx_offset_s": 0.4,
+      "lip_sync": false,
+      "notes_es": "",
+      "prompt": "High-budget theatrical 1990s graphic-novel cel-shaded animation blending winter wasteland solitude with warm golden holiday candlelight, crisp black ink outlines, painterly brushwork, subtle 35mm film grain, 24fps cinematic anime motion. CANONICAL IDENTITY LOCK: Match char_player_vault111.png / char_player_vault111_medium.png strictly for the Vault 111 traveler—completely bald shaved-head Black man with smooth bare scalp (ZERO hair, ZERO hat), thin neat dark mustache and light short trimmed chin beard, natural brown eyes, blue-and-yellow Vault 111 jumpsuit with crisp yellow '111' on back. Slow crane push-in across frozen ruined Sanctuary Hills houses under pale winter clouds as the lone bald Vault 111 traveler (showing crisp yellow 111 on back) walks silently up the cracked road. Sparse drifting snow motes catch dim dawn light. No spoken dialogue, no voiceover, no text, no subtitles, no UI or HUD overlays. Pure atmospheric ambient soundscape only."
+    },
+    {
+      "shot_id": "S02",
+      "act_num": 1,
+      "act_code": "Acto1",
+      "title_es": "104.7 MHz en el Pip-Boy · Chestnut Hillock",
+      "title_en": "104.7 MHz on the Pip-Boy · Chestnut Hillock",
+      "comic_panel": "p03_p1",
+      "comic_anchor_y": 0.36,
+      "comic_anchor_x": 0.5,
+      "end_comic_panel": null,
+      "end_comic_anchor_y": null,
+      "end_comic_anchor_x": null,
+      "ts": 72.0,
+      "crop": [
+        0.08,
+        0.02,
+        0.92,
+        0.74
+      ],
+      "anchor": [
+        0.5,
+        0.45
+      ],
+      "erase_boxes": [],
+      "gamma": 1.16,
+      "strength": 0.36,
+      "control": 0.78,
+      "seed": 610102,
+      "scene_hint": "bald Vault 111 traveler tuning glowing green wrist Pip-Boy beside ruined house",
+      "end_ts": null,
+      "flow_mode": "Ingredients to Video",
+      "duration_gen_sec": 12,
+      "duration_reason_es": "Ritmo narrativo estándar del diálogo/escena",
+      "credits": 120,
+      "ingredients": [
+        "char_player_vault111_medium.png"
+      ],
+      "speaker": "nicholas",
+      "line_es": "Pero una tarde gris, entre estática muerta, su Pip-Boy captó un susurro antiguo en 104.7 MHz... y decidió buscar su origen sin sacar el arma.",
+      "line_en": "Then one gray afternoon, through dead static, his Pip-Boy caught an old whisper at 104.7 MHz... and he chose to follow it without drawing a gun.",
+      "gameplay": {
+        "start_s": 86.0,
+        "dur_s": 5.5,
+        "label_es": "104.7 MHz · Sintonía Pip-Boy",
+        "label_en": "104.7 MHz · Pip-Boy Signal"
+      },
+      "cam_motion": "push_in",
+      "sfx": "ney_sfx_radio_tune.mp3",
+      "sfx_offset_s": 0.6,
+      "lip_sync": false,
+      "notes_es": "",
+      "prompt": "High-budget theatrical 1990s graphic-novel cel-shaded animation blending winter wasteland solitude with warm golden holiday candlelight, crisp black ink outlines, painterly brushwork, subtle 35mm film grain, 24fps cinematic anime motion. CANONICAL IDENTITY LOCK: Match char_player_vault111.png / char_player_vault111_medium.png strictly for the Vault 111 traveler—completely bald shaved-head Black man with smooth bare scalp (ZERO hair, ZERO hat), thin neat dark mustache and light short trimmed chin beard, natural brown eyes, blue-and-yellow Vault 111 jumpsuit with crisp yellow '111' on back. Single continuous steady shot beside the weathered ruined house as the bald Vault 111 traveler slightly adjusts his wrist Pip-Boy tuned to 104.7 MHz and gazes thoughtfully across the overcast wasteland while subtle cold wind motes drift by. No spoken dialogue, no voiceover, no text, no subtitles, no UI or HUD overlays. Pure atmospheric ambient soundscape only."
+    },
+    {
+      "shot_id": "S03",
+      "act_num": 1,
+      "act_code": "Acto1",
+      "title_es": "El árbol encendido en el bosque oscuro",
+      "title_en": "The Lit Evergreen in the Dark Woods",
+      "comic_panel": "p04_p0",
+      "comic_anchor_y": 0.5,
+      "comic_anchor_x": 0.5,
+      "end_comic_panel": null,
+      "end_comic_anchor_y": null,
+      "end_comic_anchor_x": null,
+      "ts": 184.0,
+      "crop": [
+        0.08,
+        0.02,
+        0.92,
+        0.74
+      ],
+      "anchor": [
+        0.5,
+        0.45
+      ],
+      "erase_boxes": [],
+      "gamma": 1.16,
+      "strength": 0.36,
+      "control": 0.78,
+      "seed": 610103,
+      "scene_hint": "lonely decorated Christmas tree shining warmly in dark winter forest over hatch",
+      "end_ts": null,
+      "flow_mode": "Ingredients to Video",
+      "duration_gen_sec": 8,
+      "duration_reason_es": "Plano corto de atmósfera / establecimiento",
+      "credits": 120,
+      "ingredients": [],
+      "speaker": "nicholas",
+      "line_es": "En mitad del bosque nocturno brillaba una luz imposible: un pequeño árbol encendido sobre una trampilla escondida.",
+      "line_en": "Deep inside the frozen midnight woods glowed an impossible light: a single decorated Christmas tree above a hidden cellar hatch.",
+      "gameplay": null,
+      "cam_motion": "push_in",
+      "sfx": null,
+      "sfx_offset_s": 0.4,
+      "lip_sync": false,
+      "notes_es": "",
+      "prompt": "High-budget theatrical 1990s graphic-novel cel-shaded animation blending winter wasteland solitude with warm golden holiday candlelight, crisp black ink outlines, painterly brushwork, subtle 35mm film grain, 24fps cinematic anime motion. Slow smooth glide through frozen midnight pines toward a single decorated Christmas tree glowing softly with colorful holiday bulbs beside a hidden wooden trapdoor. No spoken dialogue, no voiceover, no text, no subtitles, no UI or HUD overlays. Pure atmospheric ambient soundscape only."
+    },
+    {
+      "shot_id": "S04",
+      "act_num": 1,
+      "act_code": "Acto1",
+      "title_es": "Clara Buci en el sótano de ladrillo",
+      "title_en": "Clara Buci in the Brick Cellar",
+      "comic_panel": "p04_p3",
+      "comic_anchor_y": 0.45,
+      "comic_anchor_x": 0.5,
+      "end_comic_panel": null,
+      "end_comic_anchor_y": null,
+      "end_comic_anchor_x": null,
+      "ts": 224.5,
+      "crop": [
+        0.08,
+        0.02,
+        0.92,
+        0.74
+      ],
+      "anchor": [
+        0.5,
+        0.45
+      ],
+      "erase_boxes": [],
+      "gamma": 1.16,
+      "strength": 0.36,
+      "control": 0.78,
+      "seed": 610104,
+      "scene_hint": "warm brick cellar illuminated by lantern close-up of Clara Buci speaking with relief",
+      "end_ts": null,
+      "flow_mode": "Ingredients to Video",
+      "duration_gen_sec": 12,
+      "duration_reason_es": "Ritmo narrativo estándar del diálogo/escena",
+      "credits": 120,
+      "ingredients": [
+        "char_clara_buci.png"
+      ],
+      "speaker": "clara",
+      "line_es": "¡Quieto! Voy desarmada... Soy Clara Buci. Llevo semanas intentando emitir la vieja cinta de mi madre.",
+      "line_en": "Wait! I'm unarmed... I'm Clara Buci. I've spent weeks trying to broadcast my mother's old cassette song.",
+      "gameplay": null,
+      "cam_motion": "push_in",
+      "sfx": null,
+      "sfx_offset_s": 0.4,
+      "lip_sync": true,
+      "notes_es": "",
+      "prompt": "High-budget theatrical 1990s graphic-novel cel-shaded animation blending winter wasteland solitude with warm golden holiday candlelight, crisp black ink outlines, painterly brushwork, subtle 35mm film grain, 24fps cinematic anime motion. IDENTITY LOCK: Match char_clara_buci.png for Clara Buci (young woman, short neat auburn-brown hair, olive-tan jacket and light scarf). Warm lantern-lit close-up inside the humble brick underground cellar as young auburn-haired Clara Buci lowers her guard, smiles with gentle relief, and speaks softly to the traveler across the table. Strictly NO burned-in subtitles, NO captions, NO text overlays, NO speech bubbles, NO UI or HUD overlays."
+    },
+    {
+      "shot_id": "S05",
+      "act_num": 1,
+      "act_code": "Acto1",
+      "title_es": "El cuento de la madre sobre el viajero de rojo",
+      "title_en": "Her Mother's Tale of the Traveler in Red",
+      "comic_panel": "p05_p1",
+      "comic_anchor_y": 0.45,
+      "comic_anchor_x": 0.5,
+      "end_comic_panel": null,
+      "end_comic_anchor_y": null,
+      "end_comic_anchor_x": null,
+      "ts": 256.0,
+      "crop": [
+        0.08,
+        0.02,
+        0.92,
+        0.74
+      ],
+      "anchor": [
+        0.5,
+        0.45
+      ],
+      "erase_boxes": [],
+      "gamma": 1.16,
+      "strength": 0.36,
+      "control": 0.78,
+      "seed": 610105,
+      "scene_hint": "bald Vault 111 traveler listening warmly beside oil lantern inside brick cellar",
+      "end_ts": null,
+      "flow_mode": "Ingredients to Video",
+      "duration_gen_sec": 12,
+      "duration_reason_es": "Ritmo narrativo estándar del diálogo/escena",
+      "credits": 120,
+      "ingredients": [
+        "char_player_vault111.png"
+      ],
+      "speaker": "clara",
+      "line_es": "Ella me decía que bastaba encender un árbol y lanzar «Noche de Paz» al aire... para que Santa Claus supiera encontrarnos.",
+      "line_en": "She told me that lighting one evergreen and sending Silent Night across the dial was enough... for Santa Claus to find us.",
+      "gameplay": null,
+      "cam_motion": "push_in",
+      "sfx": null,
+      "sfx_offset_s": 0.4,
+      "lip_sync": false,
+      "notes_es": "",
+      "prompt": "High-budget theatrical 1990s graphic-novel cel-shaded animation blending winter wasteland solitude with warm golden holiday candlelight, crisp black ink outlines, painterly brushwork, subtle 35mm film grain, 24fps cinematic anime motion. CANONICAL IDENTITY LOCK: Match char_player_vault111.png / char_player_vault111_medium.png strictly for the Vault 111 traveler—completely bald shaved-head Black man with smooth bare scalp (ZERO hair, ZERO hat), thin neat dark mustache and light short trimmed chin beard, natural brown eyes, blue-and-yellow Vault 111 jumpsuit with crisp yellow '111' on back. Gentle slow push-in inside the warm brick shelter as the bald finely bearded Vault 111 traveler listens earnestly while golden lantern shadows flicker softly across aged mortar walls. No spoken dialogue, no voiceover, no text, no subtitles, no UI or HUD overlays. Pure atmospheric ambient soundscape only."
+    },
+    {
+      "shot_id": "S06",
+      "act_num": 1,
+      "act_code": "Acto1",
+      "title_es": "Reparar la radio y encender la bombilla",
+      "title_en": "Seating the Tube & Lighting the Tree",
+      "comic_panel": "p29_p0",
+      "comic_anchor_y": 0.5,
+      "comic_anchor_x": 0.5,
+      "end_comic_panel": null,
+      "end_comic_anchor_y": null,
+      "end_comic_anchor_x": null,
+      "ts": 376.0,
+      "crop": [
+        0.08,
+        0.02,
+        0.92,
+        0.74
+      ],
+      "anchor": [
+        0.5,
+        0.45
+      ],
+      "erase_boxes": [],
+      "gamma": 1.16,
+      "strength": 0.36,
+      "control": 0.78,
+      "seed": 610106,
+      "scene_hint": "decorated cellar Christmas tree glowing brightly beside Clara and Vault 111 traveler",
+      "end_ts": null,
+      "flow_mode": "Ingredients to Video",
+      "duration_gen_sec": 12,
+      "duration_reason_es": "Ritmo narrativo estándar del diálogo/escena",
+      "credits": 120,
+      "ingredients": [
+        "char_clara_buci.png",
+        "char_player_vault111_medium.png"
+      ],
+      "speaker": "player",
+      "line_es": "Una válvula intacta y una vieja bombilla bastaron. Cuando el árbol brilló, la nana de su madre volvió a cruzar la Commonwealth.",
+      "line_en": "One intact vacuum tube and one warm bulb were enough. The moment the tree lit up, her mother's lullaby drifted back across the frozen air.",
+      "gameplay": {
+        "start_s": 355.0,
+        "dur_s": 6.5,
+        "label_es": "Emisión 104.7 MHz activa",
+        "label_en": "104.7 MHz Broadcast Online"
+      },
+      "cam_motion": "pull_out",
+      "sfx": "ney_sfx_hearth_swell.mp3",
+      "sfx_offset_s": 1.2,
+      "lip_sync": false,
+      "notes_es": "",
+      "prompt": "High-budget theatrical 1990s graphic-novel cel-shaded animation blending winter wasteland solitude with warm golden holiday candlelight, crisp black ink outlines, painterly brushwork, subtle 35mm film grain, 24fps cinematic anime motion. CANONICAL IDENTITY LOCK: Match char_player_vault111.png / char_player_vault111_medium.png strictly for the Vault 111 traveler—completely bald shaved-head Black man with smooth bare scalp (ZERO hair, ZERO hat), thin neat dark mustache and light short trimmed chin beard, natural brown eyes, blue-and-yellow Vault 111 jumpsuit with crisp yellow '111' on back. IDENTITY LOCK: Match char_clara_buci.png for Clara Buci (young woman, short neat auburn-brown hair, olive-tan jacket and light scarf). Warm cellar wide shot as the decorated Christmas tree glows brightly with colorful holiday lights, subtly twinkling while Clara Buci and the bald Vault 111 traveler (crisp 111 on back) admire it peacefully. No spoken dialogue, no voiceover, no text, no subtitles, no UI or HUD overlays. Pure atmospheric ambient soundscape only."
+    },
+    {
+      "shot_id": "S07",
+      "act_num": 1,
+      "act_code": "Acto1",
+      "title_es": "Respuesta en 106.3 MHz desde el noroeste",
+      "title_en": "Incoming Reply on 106.3 MHz from the Hills",
+      "comic_panel": "p07_p3",
+      "comic_anchor_y": 0.45,
+      "comic_anchor_x": 0.5,
+      "end_comic_panel": null,
+      "end_comic_anchor_y": null,
+      "end_comic_anchor_x": null,
+      "ts": 458.0,
+      "crop": [
+        0.08,
+        0.02,
+        0.92,
+        0.74
+      ],
+      "anchor": [
+        0.5,
+        0.45
+      ],
+      "erase_boxes": [],
+      "gamma": 1.16,
+      "strength": 0.36,
+      "control": 0.78,
+      "seed": 610107,
+      "scene_hint": "determined bald Vault 111 traveler speaking in warm brick cellar",
+      "end_ts": null,
+      "flow_mode": "Ingredients to Video",
+      "duration_gen_sec": 12,
+      "duration_reason_es": "Ritmo narrativo estándar del diálogo/escena",
+      "credits": 120,
+      "ingredients": [
+        "char_player_vault111.png"
+      ],
+      "speaker": "player",
+      "line_es": "¡Clara! Alguien responde en 106.3 MHz con una melodía navideña antigua. Iré hasta las colinas del noroeste.",
+      "line_en": "Clara! Someone just answered on 106.3 MHz with an old holiday melody. I'm heading into the northwest hills.",
+      "gameplay": null,
+      "cam_motion": "push_in",
+      "sfx": "ney_sfx_radio_tune.mp3",
+      "sfx_offset_s": 0.3,
+      "lip_sync": true,
+      "notes_es": "",
+      "prompt": "High-budget theatrical 1990s graphic-novel cel-shaded animation blending winter wasteland solitude with warm golden holiday candlelight, crisp black ink outlines, painterly brushwork, subtle 35mm film grain, 24fps cinematic anime motion. CANONICAL IDENTITY LOCK: Match char_player_vault111.png / char_player_vault111_medium.png strictly for the Vault 111 traveler—completely bald shaved-head Black man with smooth bare scalp (ZERO hair, ZERO hat), thin neat dark mustache and light short trimmed chin beard, natural brown eyes, blue-and-yellow Vault 111 jumpsuit with crisp yellow '111' on back. Determined warm close shot in the brick cellar as the bald bearded Vault 111 traveler glances up thoughtfully and speaks earnestly to Clara off-camera about the 106.3 MHz signal from the northwest hills. Strictly NO burned-in subtitles, NO captions, NO text overlays, NO speech bubbles, NO UI or HUD overlays."
+    },
+    {
+      "shot_id": "S08",
+      "act_num": 1,
+      "act_code": "Acto1",
+      "title_es": "La hoguera en la cresta helada",
+      "title_en": "The Campfire on the Frozen Ridge",
+      "comic_panel": "p08_p3",
+      "comic_anchor_y": 0.48,
+      "comic_anchor_x": 0.5,
+      "end_comic_panel": null,
+      "end_comic_anchor_y": null,
+      "end_comic_anchor_x": null,
+      "ts": 534.0,
+      "crop": [
+        0.08,
+        0.02,
+        0.92,
+        0.74
+      ],
+      "anchor": [
+        0.5,
+        0.45
+      ],
+      "erase_boxes": [],
+      "gamma": 1.16,
+      "strength": 0.36,
+      "control": 0.78,
+      "seed": 610108,
+      "scene_hint": "Vault traveler meeting Nicholas in crimson fur coat beside winter forest campfire",
+      "end_ts": null,
+      "flow_mode": "Ingredients to Video",
+      "duration_gen_sec": 12,
+      "duration_reason_es": "Ritmo narrativo estándar del diálogo/escena",
+      "credits": 120,
+      "ingredients": [
+        "char_nicholas_santa_medium.png",
+        "char_player_vault111_medium.png"
+      ],
+      "speaker": "nicholas",
+      "line_es": "Baja el arma, viajero. Sentí una lucecita encenderse en el barro... y aquí arriba solo hallarás a un viejo frente a su fuego.",
+      "line_en": "Lower your weapon, traveler. I felt one small spark kindle in the mud... and up here you'll only find an old man by his fire.",
+      "gameplay": {
+        "start_s": 514.0,
+        "dur_s": 6.5,
+        "label_es": "106.3 MHz · La hoguera de Nicolás",
+        "label_en": "106.3 MHz · Nicholas's Campfire"
+      },
+      "cam_motion": "push_in",
+      "sfx": null,
+      "sfx_offset_s": 0.4,
+      "lip_sync": false,
+      "notes_es": "",
+      "prompt": "High-budget theatrical 1990s graphic-novel cel-shaded animation blending winter wasteland solitude with warm golden holiday candlelight, crisp black ink outlines, painterly brushwork, subtle 35mm film grain, 24fps cinematic anime motion. CANONICAL IDENTITY LOCK: Use char_nicholas_santa.png strictly for Nicholas (Santa Claus)—wide jolly elderly man, voluminous snowy white beard and mustache, plush crimson red fur-trimmed Santa coat with wide black belt and gold buckle, red Santa hat with white fur trim, NEVER wearing glasses. CANONICAL IDENTITY LOCK: Match char_player_vault111.png / char_player_vault111_medium.png strictly for the Vault 111 traveler—completely bald shaved-head Black man with smooth bare scalp (ZERO hair, ZERO hat), thin neat dark mustache and light short trimmed chin beard, natural brown eyes, blue-and-yellow Vault 111 jumpsuit with crisp yellow '111' on back. Atmospheric winter night pine-ridge shot as the bald Vault 111 traveler stands peacefully unarmed facing jolly white-bearded Santa Claus Nicholas in his crimson fur coat beside the warm glowing ridge campfire. No spoken dialogue, no voiceover, no text, no subtitles, no UI or HUD overlays. Pure atmospheric ambient soundscape only."
+    }
+  ],
+  "summary": {
+    "shot_count": 8,
+    "keyframes_16x9": 8,
+    "gameplay_inserts": 3,
+    "total_flow_sec": 92,
+    "flow_credits": 960
+  }
+}

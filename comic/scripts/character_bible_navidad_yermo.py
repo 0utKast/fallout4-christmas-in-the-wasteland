@@ -1,0 +1,270 @@
+# -*- coding: utf-8 -*-
+"""
+character_bible_navidad_yermo.py
+================================
+Multi-state, multi-scale Canonical Character Bible for the 32-page
+"Navidad en el Yermo / Christmas in the Wasteland" graphic novel, powered by ComicGuard v1.
+"""
+
+from __future__ import annotations
+
+import pathlib
+import sys
+
+STARFIELD_ROOT = pathlib.Path(r"C:\Users\educa\Documents\Mods_Starfield")
+if str(STARFIELD_ROOT) not in sys.path:
+    sys.path.insert(0, str(STARFIELD_ROOT))
+
+from comic_guard.character_bible_schema import (  # noqa: E402
+    CharacterState,
+    ConsistencyThresholds,
+)
+
+VIDEOS = {
+    "V1": pathlib.Path(r"C:\Users\educa\Documents\Bandicam\Fallout4 2026-12-13 07-58-47-613.mp4"),
+}
+
+CHAR_BIBLE: dict[str, CharacterState] = {
+    "nicholas:santa": CharacterState(
+        character_id="nicholas",
+        state_id="santa",
+        display_name="Nicholas (Santa Claus)",
+        role_desc="Weathered kindly Santa Claus answering Clara's 104.7 MHz beacon in the Wasteland",
+        pos_lock="jolly elderly Santa Nicholas, thick snow-white beard, plush red fur-trimmed Santa coat, red Santa hat",
+        neg_lock="black beard, dark beard, brown beard, glasses, spectacles, youthful clean-shaven face, blue jumpsuit, power armor, woman, dark robe",
+        accent_hex="#c62828",
+        thresholds=ConsistencyThresholds(
+            min_dino_canon=0.38,
+            min_dino_raw=0.38,
+            min_ssim=0.35,
+            min_canny_iou=0.02,
+            min_color_corr=0.38,
+            min_vlm_score=6.8,
+        ),
+    ),
+    "player:vault111": CharacterState(
+        character_id="player",
+        state_id="vault111",
+        display_name="The Sole Survivor (Vault 111)",
+        role_desc="Wasteland traveler in Vault 111 jumpsuit following the Winter Signal",
+        pos_lock="completely bald shaved-head Black man, smooth bare brown scalp, short neat mustache and light short trimmed beard, brown eyes, blue yellow Vault 111 jumpsuit, yellow 111",
+        neg_lock="hair, black hair, red hair, buzzcut, hairline, hat, cap, clean-shaven, hairless chin, mustache only, bushy beard, white beard, yellow eyes, woman, power armor",
+        accent_hex="#3a7ca5",
+        thresholds=ConsistencyThresholds(
+            min_dino_canon=0.38,
+            min_dino_raw=0.38,
+            min_ssim=0.35,
+            min_canny_iou=0.02,
+            min_color_corr=0.38,
+            min_vlm_score=6.8,
+        ),
+    ),
+    "clara:buci": CharacterState(
+        character_id="clara",
+        state_id="buci",
+        display_name="Clara Buci",
+        role_desc="Young wasteland survivor keeping her mother's Christmas tape alive in a cellar",
+        pos_lock="young woman Clara, short auburn hair, olive utility jacket",
+        neg_lock="Santa coat, beard, bald man, blue jumpsuit, helmet, bikini, armor",
+        accent_hex="#f2b84b",
+        thresholds=ConsistencyThresholds(
+            min_dino_canon=0.38,
+            min_dino_raw=0.38,
+            min_ssim=0.35,
+            min_canny_iou=0.02,
+            min_color_corr=0.38,
+            min_vlm_score=6.8,
+        ),
+    ),
+    "thomas:ghoul": CharacterState(
+        character_id="thomas",
+        state_id="ghoul",
+        display_name="Thomas",
+        role_desc="Friendly roadside ghoul sharing clean water at dawn near the tracks",
+        pos_lock="bald friendly Fallout ghoul Thomas, wrinkled scarred pale skin, worn tan jacket",
+        neg_lock="white beard, beard, hair, skeleton, white skull, bone skull, Santa hat, blue Vault suit, green crosshair",
+        accent_hex="#7cb342",
+        thresholds=ConsistencyThresholds(
+            min_dino_canon=0.36,
+            min_dino_raw=0.38,
+            min_ssim=0.35,
+            min_canny_iou=0.02,
+            min_color_corr=0.36,
+            min_vlm_score=6.8,
+        ),
+    ),
+    "matthew:toymaker": CharacterState(
+        character_id="matthew",
+        state_id="toymaker",
+        display_name="Matthew",
+        role_desc="Old scrapyard toy craftsman mending teddy bears and starlight music boxes",
+        pos_lock="elderly toymaker Matthew, spectacles, olive-grey jacket",
+        neg_lock="Santa hat, blue Vault suit, woman, helmet, power armor, neon",
+        accent_hex="#d47a2c",
+        thresholds=ConsistencyThresholds(
+            min_dino_canon=0.36,
+            min_dino_raw=0.38,
+            min_ssim=0.35,
+            min_canny_iou=0.02,
+            min_color_corr=0.36,
+            min_vlm_score=6.8,
+        ),
+    ),
+    "caleb:raider": CharacterState(
+        character_id="caleb",
+        state_id="raider",
+        display_name="Caleb",
+        role_desc="Desperate wasteland raider trying to save a fever-struck child in his camp",
+        pos_lock="weathered survivor Caleb, worn brown leather longcoat",
+        neg_lock="Santa hat, blue Vault suit, power armor, glowing neon, cartoon armor",
+        accent_hex="#d9534f",
+        thresholds=ConsistencyThresholds(
+            min_dino_canon=0.36,
+            min_dino_raw=0.38,
+            min_ssim=0.35,
+            min_canny_iou=0.02,
+            min_color_corr=0.36,
+            min_vlm_score=6.8,
+        ),
+    ),
+    "martha:caravan": CharacterState(
+        character_id="martha",
+        state_id="caravan",
+        display_name="Martha",
+        role_desc="Tough wasteland caravan merchant defending vital food and water supplies",
+        pos_lock="caravan woman Martha, brown hooded jacket and scarf",
+        neg_lock="Santa hat, white beard, blue Vault suit, bald man, neon armor",
+        accent_hex="#2f7a53",
+        thresholds=ConsistencyThresholds(
+            min_dino_canon=0.36,
+            min_dino_raw=0.38,
+            min_ssim=0.35,
+            min_canny_iou=0.02,
+            min_color_corr=0.36,
+            min_vlm_score=6.8,
+        ),
+    ),
+}
+
+SHEET_SPECS = [
+    {
+        "char_key": "nicholas:santa",
+        "video_path": VIDEOS["V1"],
+        "ts": 1096.0,
+        "crop": [0.42, 0.02, 0.92, 0.70],
+        "erase_boxes": [],
+        "gamma": 1.22,
+        "seed": 440101,
+        "scene_prompt": "seated beside warm forest campfire at dusk, graphic novel character sheet",
+    },
+    {
+        "char_key": "nicholas:santa",
+        "scale_tag": "medium",
+        "video_path": VIDEOS["V1"],
+        "ts": 1588.0,
+        "crop": [0.40, 0.02, 0.90, 0.70],
+        "erase_boxes": [],
+        "gamma": 1.14,
+        "seed": 440102,
+        "scene_prompt": "standing beneath festive Diamond City Christmas square garlands, comic sheet",
+    },
+    {
+        "char_key": "nicholas:santa",
+        "scale_tag": "wide",
+        "video_path": VIDEOS["V1"],
+        "ts": 1715.0,
+        "crop": [0.04, 0.14, 0.44, 0.70],
+        "erase_boxes": [],
+        "gamma": 1.15,
+        "seed": 440110,
+        "scene_prompt": "Nicholas Santa standing beside festive Diamond City Christmas tree",
+    },
+    {
+        "char_key": "player:vault111",
+        "video_path": VIDEOS["V1"],
+        "ts": 244.0,
+        "crop": [0.14, 0.00, 0.62, 0.68],
+        "erase_boxes": [],
+        "gamma": 1.18,
+        "seed": 440103,
+        "scene_prompt": "inside warm brick cellar lit by oil lantern, graphic novel character sheet",
+    },
+    {
+        "char_key": "player:vault111",
+        "scale_tag": "medium",
+        "video_path": VIDEOS["V1"],
+        "ts": 358.0,
+        "crop": [0.18, 0.16, 0.58, 0.70],
+        "erase_boxes": [],
+        "gamma": 1.18,
+        "strength": 0.26,
+        "control": 0.88,
+        "seed": 440104,
+        "scene_prompt": "back three-quarter view blue Vault 111 traveler inside warm cellar",
+    },
+    {
+        "char_key": "player:vault111",
+        "scale_tag": "wide",
+        "video_path": VIDEOS["V1"],
+        "ts": 28.0,
+        "crop": [0.24, 0.14, 0.62, 0.70],
+        "erase_boxes": [],
+        "gamma": 1.16,
+        "strength": 0.26,
+        "control": 0.88,
+        "seed": 440111,
+        "scene_prompt": "back three-quarter view blue Vault 111 traveler on winter street",
+    },
+    {
+        "char_key": "clara:buci",
+        "video_path": VIDEOS["V1"],
+        "ts": 224.5,
+        "crop": [0.38, 0.02, 0.86, 0.68],
+        "erase_boxes": [],
+        "gamma": 1.14,
+        "seed": 440105,
+        "scene_prompt": "inside warm brick cellar, hopeful close-up comic character sheet",
+    },
+    {
+        "char_key": "thomas:ghoul",
+        "video_path": VIDEOS["V1"],
+        "ts": 1634.0,
+        "crop": [0.45, 0.355, 0.555, 0.470],
+        "erase_boxes": [],
+        "gamma": 1.18,
+        "strength": 0.28,
+        "control": 0.86,
+        "seed": 440106,
+        "scene_prompt": "seated calmly in sunlit festive Diamond City market, bald scarred ghoul close-up portrait",
+    },
+    {
+        "char_key": "matthew:toymaker",
+        "video_path": VIDEOS["V1"],
+        "ts": 912.0,
+        "crop": [0.42, 0.00, 0.94, 0.72],
+        "erase_boxes": [],
+        "gamma": 1.35,
+        "seed": 440107,
+        "scene_prompt": "elderly bearded craftsman Matthew with glasses in twilight woods, crisp close-up portrait",
+    },
+    {
+        "char_key": "caleb:raider",
+        "video_path": VIDEOS["V1"],
+        "ts": 1248.0,
+        "crop": [0.48, 0.24, 0.66, 0.62],
+        "erase_boxes": [],
+        "gamma": 1.16,
+        "seed": 440108,
+        "scene_prompt": "standing in sunlit autumn wasteland camp beside tent, graphic novel character sheet",
+    },
+    {
+        "char_key": "martha:caravan",
+        "video_path": VIDEOS["V1"],
+        "ts": 1344.0,
+        "crop": [0.42, 0.00, 0.90, 0.72],
+        "erase_boxes": [],
+        "gamma": 1.16,
+        "seed": 440109,
+        "scene_prompt": "caravan leader Martha in hooded jacket and scarf outdoors, crisp close-up portrait",
+    },
+]

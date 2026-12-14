@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark" />
+  <title>Code Spotlight &amp; Live Lab • Pipeline 3D -&gt; NPC Jugable (Santa Claus)</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg-page: #0b0f19;
+      --bg-panel: #111827;
+      --bg-editor: #1e1e1e;
+      --bg-header: #252526;
+      --border: #334155;
+      --accent: #38bdf8;
+      --accent-strong: #0284c7;
+      --green: #4ade80;
+      --amber: #fbbf24;
+      --red: #f87171;
+      --text-main: #e2e8f0;
+      --text-muted: #94a3b8;
+      --kw: #c586c0;
+      --st: #569cd6;
+      --tp: #4ec9b0;
+      --vr: #9cdcfe;
+      --fn: #dcdcaa;
+      --nm: #b5cea8;
+      --str: #ce9178;
+      --cm: #6a9955;
+      scrollbar-color: #475569 #0f172a;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      overflow: hidden;
+      background: var(--bg-page);
+      color: var(--text-main);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    .container {
+      max-width: 1520px;
+      height: 100vh;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      flex-shrink: 0;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: #7dd3fc;
+      background: rgba(2, 132, 199, 0.22);
+      border: 1px solid var(--accent);
+      padding: 2px 9px;
+      border-radius: 999px;
+      margin-bottom: 4px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 20px;
+      color: #f8fafc;
+    }
+
+    .subtitle {
+      margin: 2px 0 0 0;
+      color: var(--text-muted);
+      font-size: 13px;
+    }
+
+    .header-meta {
+      text-align: right;
+      font-size: 12px;
+      color: var(--text-muted);
+      background: var(--bg-panel);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 7px 12px;
+      flex-shrink: 0;
+    }
+
+    .header-meta strong {
+      color: #f8fafc;
+      display: block;
+      margin-bottom: 2px;
+    }
+
+    .main-grid {
+      flex: 1;
+      min-height: 0;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 14px;
+    }
+
+    .panel {
+      background: var(--bg-panel);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      display: flex;
+      flex-direction: column;
+      min-height: 0;
+      overflow: hidden;
+    }
+
+    .panel-header {
+      background: var(--bg-header);
+      border-bottom: 1px solid var(--border);
+      padding: 9px 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      color: var(--text-muted);
+      flex-shrink: 0;
+    }
+
+    .panel-title {
+      color: #f8fafc;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--accent);
+      display: inline-block;
+    }
+
+    .code-viewport {
+      flex: 1;
+      min-height: 0;
+      overflow-y: auto;
+      background: var(--bg-editor);
+      padding: 12px 14px;
+      font-family: "Cascadia Code", "Fira Code", Consolas, monospace;
+      font-size: 12.2px;
+      line-height: 1.48;
+      scroll-behavior: smooth;
+    }
+
+    .code-block {
+      border-left: 3px solid transparent;
+      border-radius: 6px;
+      padding: 8px 10px;
+      margin-bottom: 10px;
+      transition: opacity 0.25s ease, background-color 0.25s ease, border-color 0.25s ease;
+    }
+
+    .code-block.dimmed {
+      opacity: 0.26;
+    }
+
+    .code-block.spotlight {
+      opacity: 1;
+      background: rgba(56, 189, 248, 0.09);
+      border-left-color: var(--accent);
+    }
+
+    .code-tag {
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--accent);
+      margin-bottom: 4px;
+      display: block;
+    }
+
+    pre {
+      margin: 0;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+
+    .kw { color: var(--kw); }
+    .fn { color: var(--fn); }
+    .vr { color: var(--vr); }
+    .nm { color: var(--nm); }
+    .str { color: var(--str); }
+    .cm { color: var(--cm); }
+    .tp { color: var(--tp); }
+
+    .sim-body {
+      flex: 1;
+      min-height: 0;
+      padding: 12px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      overflow-y: auto;
+    }
+
+    .controls {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      flex-shrink: 0;
+    }
+
+    button {
+      border: 1px solid var(--border);
+      background: #1e293b;
+      color: #f8fafc;
+      padding: 7px 12px;
+      border-radius: 7px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    button:hover {
+      background: #283548;
+      border-color: var(--accent);
+    }
+
+    button.primary {
+      background: var(--accent-strong);
+      border-color: var(--accent);
+    }
+
+    button.primary:hover {
+      background: #0369a1;
+    }
+
+    .step-pills {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .pill {
+      text-align: center;
+      padding: 6px 4px;
+      font-size: 11px;
+      font-weight: 600;
+      border-radius: 6px;
+      background: #0f172a;
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      cursor: pointer;
+    }
+
+    .pill.active {
+      color: #f8fafc;
+      border-color: var(--accent);
+      background: rgba(56, 189, 248, 0.16);
+    }
+
+    .pill.done {
+      color: var(--green);
+      border-color: rgba(74, 222, 128, 0.45);
+    }
+
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .metric-card {
+      background: #0f172a;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 10px;
+    }
+
+    .metric-label {
+      font-size: 10.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-muted);
+      margin-bottom: 3px;
+    }
+
+    .metric-value {
+      font-size: 14px;
+      font-weight: 700;
+      color: #f8fafc;
+      font-family: "Cascadia Code", Consolas, monospace;
+    }
+
+    .metric-value.ok { color: var(--green); }
+    .metric-value.warn { color: var(--amber); }
+    .metric-value.err { color: var(--red); }
+
+    .pedagogy-box {
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid #1e3a5f;
+      border-left: 4px solid var(--accent);
+      border-radius: 8px;
+      padding: 10px 12px;
+      flex-shrink: 0;
+    }
+
+    .pedagogy-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: #7dd3fc;
+      margin-bottom: 4px;
+    }
+
+    .pedagogy-text {
+      font-size: 12.5px;
+      line-height: 1.45;
+      color: var(--text-main);
+      margin: 0 0 7px 0;
+    }
+
+    .oreilly-cite {
+      font-size: 11.5px;
+      color: #cbd5e1;
+      background: rgba(56, 189, 248, 0.08);
+      border-radius: 6px;
+      padding: 6px 8px;
+      border: 1px solid rgba(56, 189, 248, 0.25);
+    }
+
+    .oreilly-cite strong { color: var(--amber); }
+
+    .console-log {
+      flex: 1;
+      min-height: 110px;
+      background: #090d16;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 9px 11px;
+      font-family: "Cascadia Code", Consolas, monospace;
+      font-size: 11.5px;
+      line-height: 1.45;
+      overflow-y: auto;
+    }
+
+    .log-line { margin-bottom: 4px; }
+    .log-ok { color: var(--green); }
+    .log-warn { color: var(--amber); }
+    .log-info { color: #93c5fd; }
+    .log-err { color: var(--red); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <span class="badge">Laboratorio Interactivo 3D &amp; Motor de Juego • Caso Santa Claus</span>
+        <h1>De la Estatua 3D al NPC Jugable: Cirugía Modular, Skinning y Contratos de Motor</h1>
+        <p class="subtitle">Pipeline verificado en Blender 5.3 + PyNifly + TRELLIS.2-4B (MIT) sobre Fallout 4 (NavidadEnElYermo.esp)</p>
+      </div>
+      <div class="header-meta">
+        <strong>Telemetría Binaria Real</strong>
+        <span>SantaSuitM: 64.385 v (29.341 + 35.044) • FaceGeom: 1.696 v</span>
+      </div>
+    </header>
+
+    <div class="main-grid">
+      <!-- COLUMNA IZQUIERDA: CODE SPOTLIGHT -->
+      <section class="panel">
+        <div class="panel-header">
+          <span class="panel-title"><span class="dot"></span>Code Spotlight — Cirugía Modular &amp; Contratos Binarios (.NIF / .esp)</span>
+          <span id="section-indicator">Paso 1 / 6</span>
+        </div>
+        <div class="code-viewport" id="code-viewport">
+
+          <div class="code-block" data-section="1">
+            <span class="code-tag">1. Paridad Exacta .tri y Retracción Mandibular (00000821.NIF)</span>
+<pre><span class="cm"># Jason Osipa: la topología facial animada exige índices inmutables</span>
+<span class="vr">mh</span> = bpy.data.objects[<span class="str">"MaleHeadHuman"</span>]
+<span class="kw">assert</span> <span class="fn">len</span>(<span class="vr">mh</span>.data.vertices) == <span class="nm">1696</span>, <span class="str">"Romper 1696v anula lip-sync .tri"</span>
+<span class="kw">for</span> i, co <span class="kw">in</span> <span class="fn">enumerate</span>(iter1_coords):
+    c_new = co.copy()
+    <span class="kw">if</span> c_new.z &lt; -<span class="nm">1.2</span>:  <span class="cm"># Retraer mentón (-2.0u) bajo la barba sin alterar orden</span>
+        t_chin = <span class="fn">min</span>(<span class="nm">1.0</span>, (-<span class="nm">1.2</span> - c_new.z) / <span class="nm">3.8</span>)
+        c_new.y -= <span class="nm">2.00</span> * t_chin
+    <span class="vr">mh</span>.data.vertices[i].co = c_new</pre>
+          </div>
+
+          <div class="code-block" data-section="2">
+            <span class="code-tag">2. Balance de Cielo Abierto (42 Rayos Fibonacci) en Doble Pared</span>
+<pre><span class="cm"># Matt Pharr (BVH): orientar sin borrar caras en mallas TRELLIS.2 (88.508 f)</span>
+<span class="kw">for</span> pi, poly <span class="kw">in</span> <span class="fn">enumerate</span>(me_hp.polygons):
+    c, n = poly.center, poly.normal.normalized()
+    n_open_pos = <span class="fn">sum</span>(<span class="nm">1</span> <span class="kw">for</span> d <span class="kw">in</span> sky_dirs_42
+                     <span class="kw">if</span> d.dot(n) &gt; <span class="nm">0.15</span> <span class="kw">and</span> bvh_hp.ray_cast(c + n*<span class="nm">0.03</span>, d)[<span class="nm">0</span>] <span class="kw">is None</span>)
+    n_open_neg = <span class="fn">sum</span>(<span class="nm">1</span> <span class="kw">for</span> d <span class="kw">in</span> sky_dirs_42
+                     <span class="kw">if</span> d.dot(n) &lt; -<span class="nm">0.15</span> <span class="kw">and</span> bvh_hp.ray_cast(c - n*<span class="nm">0.03</span>, d)[<span class="nm">0</span>] <span class="kw">is None</span>)
+    <span class="kw">if</span> n_open_neg &gt; n_open_pos <span class="kw">and</span> n_open_neg &gt;= <span class="nm">2</span>:
+        flipped_ext_idx.add(pi)  <span class="cm"># 0 caras borradas + 3 pasadas consenso local</span></pre>
+          </div>
+
+          <div class="code-block" data-section="3">
+            <span class="code-tag">3. Partición Modular Z = 61.0 Bajo Límite uint16 (Sin Decimar)</span>
+<pre><span class="cm"># Jason Gregory: BSTriShape usa índices uint16 (máximo 65.535 vértices)</span>
+<span class="kw">def</span> <span class="fn">split_suit_part</span>(src_obj, part_name, keep_upper):
+    <span class="kw">for</span> p <span class="kw">in</span> part.data.polygons:
+        is_up = p.center.z &gt;= <span class="nm">61.0</span>
+        p.select = (<span class="kw">not</span> is_up) <span class="kw">if</span> keep_upper <span class="kw">else</span> is_up
+    bpy.ops.mesh.delete(type=<span class="str">"FACE"</span>)
+
+suit_upper = <span class="fn">split_suit_part</span>(suit_obj, <span class="str">"SantaSuitUpper:0"</span>, <span class="kw">True</span>)   <span class="cm"># 29.341 v</span>
+suit_lower = <span class="fn">split_suit_part</span>(suit_obj, <span class="str">"SantaSuitLower:0"</span>, <span class="kw">False</span>)  <span class="cm"># 35.044 v</span></pre>
+          </div>
+
+          <div class="code-block" data-section="4">
+            <span class="code-tag">4. Micro-Cuadrado UV MikkTSpace + Voronoi + DirectX (+X/-Y)</span>
+<pre><span class="cm"># Akenine-Möller: dU = dV = 0 anula la tangente MikkTSpace -&gt; negro puro</span>
+_uv_offs = ((<span class="nm">0.0</span>, <span class="nm">0.0</span>), (<span class="nm">0.0015</span>, <span class="nm">0.0</span>), (<span class="nm">0.0015</span>, <span class="nm">0.0015</span>), (<span class="nm">0.0</span>, <span class="nm">0.0015</span>))
+<span class="kw">for</span> li, loop <span class="kw">in</span> <span class="fn">enumerate</span>(face.loops):
+    loop[uv_layer].uv = (base_u + _uv_offs[li % <span class="nm">4</span>][<span class="nm">0</span>], base_v + _uv_offs[li % <span class="nm">4</span>][<span class="nm">1</span>])
+
+idx_y, idx_x = <span class="fn">distance_transform_edt</span>(empty_mask, return_indices=<span class="kw">True</span>)  <span class="cm"># Voronoi</span>
+ny_dx = <span class="nm">255</span> - arr_n[:, :, <span class="nm">1</span>]  <span class="cm"># Conversión OpenGL (+Y) -&gt; DirectX (-Y) BC5</span></pre>
+          </div>
+
+          <div class="code-block" data-section="5">
+            <span class="code-tag">5. ArmAlign Cuaterniónico, z_floor Continuo y SKIN_TO_CORE</span>
+<pre><span class="cm"># Fletcher Dunn + Michael Dunsky: rotación mínima sin amputar dedos</span>
+q_fo = u_ft.rotation_difference(u_ff)
+t_clear = <span class="fn">smooth01</span>((sx * p.x - <span class="nm">22.0</span>) / <span class="nm">3.5</span>)
+z_floor = <span class="nm">84.0</span> * (<span class="nm">1.0</span> - t_clear) + <span class="nm">48.0</span> * t_clear
+<span class="kw">if</span> p.z &gt;= z_floor - <span class="nm">4.0</span>:
+    p_fore = E_f + v_ff * t_f + (q_fo @ perp_f)
+<span class="cm"># Purga *_skin/Belly_skin/Cloth_*, top 4 influencias normalizadas + MWGT=(0,0,0.78)</span></pre>
+          </div>
+
+          <div class="code-block" data-section="6">
+            <span class="code-tag">6. Contratos BOD2 en .esp y Auditoría Final 6-Gates</span>
+<pre><span class="cm"># Slots 34 + 35 (0x30) suprimen NakedHands; 0x00000001 preserva barba y gafas</span>
+arma_bod2 = <span class="fn">unpack</span>(<span class="str">"&lt;I"</span>, sd)[<span class="nm">0</span>] | <span class="nm">0x00000030</span>  <span class="cm"># 0x40000038 en NEY_ARMA_AbrigoSanta</span>
+armo_bod2 = armo_base | <span class="nm">0x00000030</span>           <span class="cm"># 0x0000F838 en NEY_ARMO_AbrigoSanta</span>
+hat_bod2  = <span class="nm">0x00000001</span>                       <span class="cm"># Hair Top solamente</span>
+mwgt      = <span class="fn">pack</span>(<span class="str">"&lt;3f"</span>, <span class="nm">0.0</span>, <span class="nm">0.0</span>, <span class="nm">0.78</span>)      <span class="cm"># Cero doble deformación abdominal</span></pre>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- COLUMNA DERECHA: SIMULADOR EN VIVO -->
+      <section class="panel">
+        <div class="panel-header">
+          <span class="panel-title"><span class="dot"></span>Simulador Determinista de Pipeline &amp; Telemetría O'Reilly</span>
+          <span id="status-badge">Listo</span>
+        </div>
+        <div class="sim-body">
+          <div class="controls">
+            <button class="primary" id="btn-run">▶ Ejecutar Simulación</button>
+            <button id="btn-step">⏭ Paso a Paso</button>
+            <button id="btn-reset">↺ Reiniciar</button>
+          </div>
+
+          <div class="step-pills" id="step-pills">
+            <div class="pill" data-step="1">1. Face .tri</div>
+            <div class="pill" data-step="2">2. 42 Rayos</div>
+            <div class="pill" data-step="3">3. Split Z61</div>
+            <div class="pill" data-step="4">4. UV / DX</div>
+            <div class="pill" data-step="5">5. ArmAlign</div>
+            <div class="pill" data-step="6">6. BOD2 .esp</div>
+          </div>
+
+          <div class="metrics-grid">
+            <div class="metric-card">
+              <div class="metric-label">FaceGeom MaleHead</div>
+              <div class="metric-value" id="m-face">---</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-label">Traje Upper / Lower</div>
+              <div class="metric-value" id="m-split">---</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-label">Det UV MikkTSpace</div>
+              <div class="metric-value" id="m-uv">---</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-label">HandCheck (.L / .R)</div>
+              <div class="metric-value" id="m-hand">---</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-label">Huesos *_skin / Cloth</div>
+              <div class="metric-value" id="m-bones">---</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-label">Máscara BOD2 / MWGT</div>
+              <div class="metric-value" id="m-bod2">---</div>
+            </div>
+          </div>
+
+          <div class="pedagogy-box">
+            <div class="pedagogy-title" id="ped-title">Pulsa «Ejecutar Simulación» o «Paso a Paso» para inspeccionar cada contrato del motor</div>
+            <p class="pedagogy-text" id="ped-text">Cada paso compara la hipótesis intuitiva errónea (Trampa Semántica) frente a la solución matemática verificada sobre los binarios reales de Santa Claus.</p>
+            <div class="oreilly-cite" id="ped-cite">
+              <strong>Corpus O'Reilly:</strong> Jason Gregory, Tomas Akenine-Möller, Matt Pharr, Fletcher Dunn, Michael Dunsky, Jason Osipa, Tina O'Hailey, Oliver Villar, Isabel Lupiani, Chip Huyen y Andrew St. Laurent.
+            </div>
+          </div>
+
+          <div class="console-log" id="console-log">
+            <div class="log-line log-info">[INIT] Estación lista. Evidencias cargadas: 7 hojas de auditoría (Fase 0 -&gt; Iteración 4).</div>
+            <div class="log-line log-info">[INIT] Malla base TRELLIS.2-4B (MIT): 88.508 caras orientadas listas para cirugía modular.</div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const STEPS = [
+        {
+          id: 1,
+          title: "Paso 1: Paridad Exacta .tri (1.696 Vértices) y Retracción Mandibular",
+          text: "Trampa Semántica: esculpir o remallar la cabeza libremente. En Creation Engine, los archivos .tri almacenan desplazamientos por índice ordinal exacto. Si cambia un vértice, el lip-sync se corrompe. Solución: proyectar sin destruir topología (1.696v exactos) y retraer la mandíbula -2.0u bajo z_local < -1.2 para que nunca atraviese la barba.",
+          cite: "<strong>Jason Osipa</strong> (Stop Staring, 3rd Ed.) &amp; <strong>Jason Gregory</strong> (Game Engine Architecture, 3rd Ed.): topología fija para morph targets y animación facial.",
+          metrics: { face: ["1.696 v (OK)", "ok"], split: ["Pendiente", "warn"], uv: ["Pendiente", "warn"], hand: ["Pendiente", "warn"], bones: ["Pendiente", "warn"], bod2: ["Pendiente", "warn"] },
+          logs: [
+            { cls: "log-warn", msg: "[TRAP-1] Remallado ingenuo (1.842 v) != BaseMaleHead.tri (1.696 v) -> lip-sync roto." },
+            { cls: "log-ok", msg: "[PASS-1] 00000821.NIF exportado con MaleHeadHuman = 1.696 v exactos + retracción -2.0 u." }
+          ]
+        },
+        {
+          id: 2,
+          title: "Paso 2: Orientación por Balance de Cielo Abierto (42 Rayos Fibonacci)",
+          text: "Trampa Semántica: aplicar normals_make_consistent() sobre una malla generada de doble pared y borrar caras interiores. Eso invierte parches exteriores y abre agujeros negros. Solución: lanzar 42 rayos Fibonacci desde c ± 0.03n contra el BVH; si n_open_neg > n_open_pos, voltear la normal sin borrar 0 caras.",
+          cite: "<strong>Matt Pharr, Wenzel Jakob &amp; Greg Humphreys</strong> (Physically Based Rendering, 3rd Ed.): aceleración BVH y muestreo esférico de visibilidad.",
+          metrics: { face: ["1.696 v (OK)", "ok"], split: ["88.508 f orient.", "warn"], uv: ["DoubleSided 0x10", "warn"], hand: ["Pendiente", "warn"], bones: ["Pendiente", "warn"], bod2: ["Pendiente", "warn"] },
+          logs: [
+            { cls: "log-info", msg: "[RAY-BVH] Parche invertido en solapa: n_open_pos(interior)=2, n_open_neg(cielo)=18 -> flip normal." },
+            { cls: "log-ok", msg: "[PASS-2] 88.508 caras orientadas por cielo abierto + 3 pasadas consenso local (0 borradas)." }
+          ]
+        },
+        {
+          id: 3,
+          title: "Paso 3: Partición Modular Z = 61.0 Bajo Techo uint16 (Sin Decimar)",
+          text: "Trampa Semántica: ejecutar DECIMATE sobre el traje para reducir triángulos o exportarlo en una única forma. Decimar colapsa las dos paredes entre sí sacando triángulos negros; unir todo roza el techo uint16 (65.535). Solución: dividir limpio en Z = 61.0 en Upper (29.341 v) y Lower (35.044 v).",
+          cite: "<strong>Jason Gregory</strong> (Game Engine Architecture, 3rd Ed.): buffers de índices de 16 bits por bloque de renderizado.",
+          metrics: { face: ["1.696 v (OK)", "ok"], split: ["29.341 + 35.044", "ok"], uv: ["DoubleSided 0x10", "warn"], hand: ["Pendiente", "warn"], bones: ["Pendiente", "warn"], bod2: ["Pendiente", "warn"] },
+          logs: [
+            { cls: "log-warn", msg: "[LIMIT] Malla sin partir (64.385 v + costuras) peligra bajo techo uint16 = 65.535." },
+            { cls: "log-ok", msg: "[PASS-3] Split Z=61.0: SantaSuitUpper:0 (29.341 v / 36.626 t) | Lower:0 (35.044 v / 40.045 t)." }
+          ]
+        },
+        {
+          id: 4,
+          title: "Paso 4: Tangente MikkTSpace (Área UV > 0), Voronoi y DirectX (+X/-Y)",
+          text: "Trampa Semántica: asignar una coordenada UV puntual idéntica a los 3 vértices de un forro interior o exportar normales OpenGL crudas. Con dU = dV = 0, la tangente MikkTSpace se anula y pinta negro puro. Solución: micro-cuadrado 0.0015 (det = 2.25e-6), relleno Voronoi en costuras y Y_dx = 255 - Y_ogl.",
+          cite: "<strong>Tomas Akenine-Möller et al.</strong> (Real-Time Rendering, 4th Ed.): espacio tangente, gutter padding y formatos BC1/BC5.",
+          metrics: { face: ["1.696 v (OK)", "ok"], split: ["29.341 + 35.044", "ok"], uv: ["det 2.25e-6 (DX)", "ok"], hand: ["Pendiente", "warn"], bones: ["Pendiente", "warn"], bod2: ["Pendiente", "warn"] },
+          logs: [
+            { cls: "log-err", msg: "[TRAP-4] UV colapsada (0.5,0.5)x3 -> det_uv = 0.0 -> tangente MikkTSpace nula (punto negro)." },
+            { cls: "log-ok", msg: "[PASS-4] Micro-cuadrado 0.0015 (det=2.25e-6) + Voronoi EDT + SantaCloth_n.dds BC5 (+X/-Y)." }
+          ]
+        },
+        {
+          id: 5,
+          title: "Paso 5: ArmAlign Cuaterniónico, z_floor Continuo y SKIN_TO_CORE",
+          text: "Trampa Semántica: usar un z_floor lineal que amputa dedos de los guantes bajo Z=64 y heredar huesos *_skin / Cloth_* de mallas vanilla junto a MWGT=(0,0,1). Solución: rotación cuaterniónica hacia Bip01 con z_floor continuo (84 -> 48), remapeo SKIN_TO_CORE a 4 huesos normalizados y MWGT=(0,0,0.78).",
+          cite: "<strong>Fletcher Dunn</strong> (3D Math Primer), <strong>Michael Dunsky</strong> (Animation Programming) &amp; <strong>Tina O'Hailey</strong> (Rig it Right!): cuaterniones, LBS y pesos sin doble deformación.",
+          metrics: { face: ["1.696 v (OK)", "ok"], split: ["29.341 + 35.044", "ok"], uv: ["det 2.25e-6 (DX)", "ok"], hand: ["5.55u / 5.81u", "ok"], bones: ["0 *_skin (Top4)", "ok"], bod2: ["MWGT (0,0,0.78)", "warn"] },
+          logs: [
+            { cls: "log-info", msg: "[ARM] Dedo en (34.0, 4.5, 66.0): z_floor=48.0 -> alineado a (39.5, 5.72, 78.42)." },
+            { cls: "log-ok", msg: "[PASS-5] HandCheck .L=5.55u, .R=5.81u (<6.0u) | 0 huesos *_skin/Cloth_* | suma=1.0000." }
+          ]
+        },
+        {
+          id: 6,
+          title: "Paso 6: Contratos BOD2 en .esp y Validación Completa en Partida",
+          text: "Trampa Semántica: equipar SantaSuitM.nif sin activar las ranuras de manos 34 y 35 en ARMA/ARMO, lo que deja las manos desnudas vanilla atravesando las mangas. Solución: BOD2 |= 0x00000030 (0x40000038 / 0x0000F838) y gorro en 0x00000001 preservando barba y ojos en NavidadEnElYermo.esp.",
+          cite: "<strong>Jason Gregory</strong> (Game Engine Architecture) &amp; <strong>Isabel Lupiani</strong> (Procedural Content Generation): equipamiento modular y auditoría automatizada.",
+          metrics: { face: ["1.696 v (OK)", "ok"], split: ["29.341 + 35.044", "ok"], uv: ["det 2.25e-6 (DX)", "ok"], hand: ["5.55u / 5.81u", "ok"], bones: ["0 *_skin (Top4)", "ok"], bod2: ["0x40000038 / 0x1", "ok"] },
+          logs: [
+            { cls: "log-ok", msg: "[PASS-6] ARMA BOD2=0x40000038 (slots 34+35 ON -> 0 NakedHands) | Hat BOD2=0x00000001." },
+            { cls: "log-ok", msg: "[VERIFIED] Cycles 6-Gates + Fallout 4 en vivo: traje, manos, barba y lip-sync sin grietas." }
+          ]
+        }
+      ];
+
+      let currentStep = 0;
+      let timerId = null;
+
+      const blocks = Array.from(document.querySelectorAll(".code-block"));
+      const pills = Array.from(document.querySelectorAll(".pill"));
+      const viewport = document.getElementById("code-viewport");
+      const consoleEl = document.getElementById("console-log");
+      const statusBadge = document.getElementById("status-badge");
+      const secIndicator = document.getElementById("section-indicator");
+
+      function setMetric(id, text, cls) {
+        const el = document.getElementById(id);
+        el.textContent = text;
+        el.className = "metric-value " + (cls || "");
+      }
+
+      function appendLog(cls, text) {
+        const div = document.createElement("div");
+        div.className = "log-line " + cls;
+        div.textContent = text;
+        consoleEl.appendChild(div);
+        consoleEl.scrollTop = consoleEl.scrollHeight;
+      }
+
+      function renderStep(stepIdx) {
+        currentStep = stepIdx;
+        const data = STEPS[stepIdx - 1];
+        secIndicator.textContent = "Paso " + stepIdx + " / 6";
+        statusBadge.textContent = stepIdx === 6 ? "Verificado OK" : "Ejecutando " + stepIdx + "/6";
+
+        blocks.forEach((b) => {
+          const sec = Number(b.getAttribute("data-section"));
+          b.classList.remove("spotlight", "dimmed");
+          if (sec === stepIdx) {
+            b.classList.add("spotlight");
+            const topPos = b.offsetTop - 16;
+            viewport.scrollTo({ top: Math.max(0, topPos), behavior: "smooth" });
+          } else {
+            b.classList.add("dimmed");
+          }
+        });
+
+        pills.forEach((p) => {
+          const s = Number(p.getAttribute("data-step"));
+          p.classList.remove("active", "done");
+          if (s === stepIdx) p.classList.add("active");
+          else if (s < stepIdx) p.classList.add("done");
+        });
+
+        setMetric("m-face", data.metrics.face[0], data.metrics.face[1]);
+        setMetric("m-split", data.metrics.split[0], data.metrics.split[1]);
+        setMetric("m-uv", data.metrics.uv[0], data.metrics.uv[1]);
+        setMetric("m-hand", data.metrics.hand[0], data.metrics.hand[1]);
+        setMetric("m-bones", data.metrics.bones[0], data.metrics.bones[1]);
+        setMetric("m-bod2", data.metrics.bod2[0], data.metrics.bod2[1]);
+
+        document.getElementById("ped-title").textContent = data.title;
+        document.getElementById("ped-text").textContent = data.text;
+        document.getElementById("ped-cite").innerHTML = data.cite;
+
+        data.logs.forEach((entry) => appendLog(entry.cls, entry.msg));
+      }
+
+      function resetAll() {
+        if (timerId) {
+          clearInterval(timerId);
+          timerId = null;
+        }
+        currentStep = 0;
+        secIndicator.textContent = "Paso 0 / 6";
+        statusBadge.textContent = "Listo";
+        blocks.forEach((b) => b.classList.remove("spotlight", "dimmed"));
+        pills.forEach((p) => p.classList.remove("active", "done"));
+        viewport.scrollTo({ top: 0, behavior: "smooth" });
+        ["m-face", "m-split", "m-uv", "m-hand", "m-bones", "m-bod2"].forEach((id) => setMetric(id, "---", ""));
+        document.getElementById("ped-title").textContent = "Pulsa «Ejecutar Simulación» o «Paso a Paso» para inspeccionar cada contrato del motor";
+        document.getElementById("ped-text").textContent = "Cada paso compara la hipótesis intuitiva errónea (Trampa Semántica) frente a la solución matemática verificada sobre los binarios reales de Santa Claus.";
+        document.getElementById("ped-cite").innerHTML = "<strong>Corpus O'Reilly:</strong> Jason Gregory, Tomas Akenine-Möller, Matt Pharr, Fletcher Dunn, Michael Dunsky, Jason Osipa, Tina O'Hailey, Oliver Villar, Isabel Lupiani, Chip Huyen y Andrew St. Laurent.";
+        consoleEl.innerHTML = '<div class="log-line log-info">[INIT] Estación lista. Evidencias cargadas: 7 hojas de auditoría (Fase 0 -> Iteración 4).</div><div class="log-line log-info">[INIT] Malla base TRELLIS.2-4B (MIT): 88.508 caras orientadas listas para cirugía modular.</div>';
+      }
+
+      document.getElementById("btn-step").addEventListener("click", () => {
+        if (timerId) {
+          clearInterval(timerId);
+          timerId = null;
+        }
+        const next = currentStep < 6 ? currentStep + 1 : 1;
+        if (next === 1 && currentStep === 6) resetAll();
+        renderStep(next);
+      });
+
+      document.getElementById("btn-run").addEventListener("click", () => {
+        resetAll();
+        let step = 1;
+        renderStep(step);
+        timerId = setInterval(() => {
+          step += 1;
+          if (step > 6) {
+            clearInterval(timerId);
+            timerId = null;
+            return;
+          }
+          renderStep(step);
+        }, 1700);
+      });
+
+      document.getElementById("btn-reset").addEventListener("click", resetAll);
+
+      pills.forEach((p) => {
+        p.addEventListener("click", () => {
+          if (timerId) {
+            clearInterval(timerId);
+            timerId = null;
+          }
+          const target = Number(p.getAttribute("data-step"));
+          consoleEl.innerHTML = "";
+          for (let s = 1; s <= target; s += 1) {
+            renderStep(s);
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
