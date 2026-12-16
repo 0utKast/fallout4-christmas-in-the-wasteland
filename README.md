@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://videotutoriales.com/"><img src="https://img.shields.io/badge/Central_Hub-videotutoriales.com-gold?style=for-the-badge" alt="Central Hub"></a>
-  <a href="https://github.com/0utKast/fallout4-christmas-in-the-wasteland/releases/tag/v1.0.0"><img src="https://img.shields.io/badge/Release-v1.0.0-red?style=for-the-badge" alt="Release v1.0.0"></a>
+  <a href="https://github.com/0utKast/fallout4-christmas-in-the-wasteland/releases/tag/v1.0.1"><img src="https://img.shields.io/badge/Release-v1.0.1-red?style=for-the-badge" alt="Release v1.0.1"></a>
   <img src="https://img.shields.io/badge/Fallout_4-1.10.163_%2B_Next--Gen-green?style=for-the-badge" alt="1.10.163 + Next-Gen">
   <img src="https://img.shields.io/badge/Creation_Club-Zero_CC_%2F_Base_Game_Only-brightgreen?style=for-the-badge" alt="Zero CC">
   <a href="LICENSE"><img src="https://img.shields.io/badge/Permissions-100%25_Open_MIT-blue?style=for-the-badge" alt="Open Permissions"></a>
@@ -21,12 +21,12 @@
 
 ---
 
-## 📦 Direct Downloads ([GitHub Release v1.0.0](https://github.com/0utKast/fallout4-christmas-in-the-wasteland/releases/tag/v1.0.0))
+## 📦 Direct Downloads ([Latest Mod v1.0.1](https://github.com/0utKast/fallout4-christmas-in-the-wasteland/releases/tag/v1.0.1) · [Multimedia Archive v1.0.0](https://github.com/0utKast/fallout4-christmas-in-the-wasteland/releases/tag/v1.0.0))
 
 | Package / Obra | Language | Format | Size | Link |
 | :--- | :---: | :---: | :---: | :--- |
-| **Mod — Christmas in the Wasteland** | `EN` | `.zip` (MO2/Vortex) | `43.26 MB` | [Download EN Mod v1.0.0](https://github.com/0utKast/fallout4-christmas-in-the-wasteland/releases/download/v1.0.0/ChristmasInTheWasteland_EN_v1.0.0.zip) |
-| **Mod — Navidad en el Yermo** | `ES` | `.zip` (MO2/Vortex) | `42.77 MB` | [Descargar Mod ES v1.0.0](https://github.com/0utKast/fallout4-christmas-in-the-wasteland/releases/download/v1.0.0/NavidadEnElYermo_ES_v1.0.0.zip) |
+| **Mod — Christmas in the Wasteland (`v1.0.1`)** | `EN` | `.zip` (MO2/Vortex) | `43.26 MB` | [Download EN Mod v1.0.1](https://github.com/0utKast/fallout4-christmas-in-the-wasteland/releases/download/v1.0.1/ChristmasInTheWasteland_EN_v1.0.1.zip) |
+| **Mod — Navidad en el Yermo (`v1.0.1`)** | `ES` | `.zip` (MO2/Vortex) | `42.77 MB` | [Descargar Mod ES v1.0.1](https://github.com/0utKast/fallout4-christmas-in-the-wasteland/releases/download/v1.0.1/NavidadEnElYermo_ES_v1.0.1.zip) |
 | **Graphic Novel (32 pages)** | `EN` | `.pdf` / `.cbz` | `34 MB` / `106 MB` | [Read PDF in Repo](comic/Christmas_in_the_Wasteland_Full_Comic_EN.pdf) · [Download CBZ](https://github.com/0utKast/fallout4-christmas-in-the-wasteland/releases/download/v1.0.0/Christmas_in_the_Wasteland_Full_Comic_EN.cbz) |
 | **Novela Gráfica / Cómic (32 páginas)** | `ES` | `.pdf` / `.cbz` | `34 MB` / `106 MB` | [Leer PDF en Repo](comic/Navidad_en_el_Yermo_Comic_Completo_ES.pdf) · [Descargar CBZ](https://github.com/0utKast/fallout4-christmas-in-the-wasteland/releases/download/v1.0.0/Navidad_en_el_Yermo_Comic_Completo_ES.cbz) |
 | **Official 4K Trailer** | `EN` | `.mp4` (`3840×2160`) | `0.989 GiB` | [Watch on YouTube](https://youtu.be/TvftGKrggYw) · [Download 4K MP4](https://github.com/0utKast/fallout4-christmas-in-the-wasteland/releases/download/v1.0.0/Christmas_in_the_Wasteland_Trailer_EN_4K_Master.mp4) |
