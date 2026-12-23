@@ -587,9 +587,9 @@ def main() -> None:
     farol_misc_modl = next((sd.rstrip(b"\x00").decode("utf-8") for st, sd in iter_subrecords(by_fid[0x01000836][2]) if st == "MODL"), "")
     assert farol_misc_modl.lower().endswith(".nif"), f"MODL inválido en FID_MISC_FAROL_ESPERANZA: {farol_misc_modl!r}"
     assert 0x0100084C in by_fid and by_fid[0x0100084C][0] == "ACTI", "Falta ACTI Farol DC (0x0100084C)"
-    farol_dc_rnam = next((sd.rstrip(b"\x00").decode("utf-8") for st, sd in iter_subrecords(by_fid[0x0100084C][2]) if st == "RNAM"), "")
+    farol_dc_rnam = next((sd.rstrip(b"\x00").decode("utf-8") for st, sd in iter_subrecords(by_fid[0x0100084C][2]) if st == "ATTX"), "")
     exp_rnam = DATA_ES.EXTRA_STRINGS["rnam_dc_lights"]
-    assert farol_dc_rnam == exp_rnam, f"RNAM inesperado en Farol DC: {farol_dc_rnam!r} != {exp_rnam!r}"
+    assert farol_dc_rnam == exp_rnam, f"ATTX inesperado en Farol DC: {farol_dc_rnam!r} != {exp_rnam!r}"
     for fl_fid, exp_cnt in ((0x0100089A, 28), (0x0100089B, 11), (0x0100089C, 39)):
         assert fl_fid in by_fid and by_fid[fl_fid][0] == "FLST", f"Falta FLST 0x{fl_fid:08X}"
         lnam_cnt = sum(1 for st, _sd in iter_subrecords(by_fid[fl_fid][2]) if st == "LNAM")

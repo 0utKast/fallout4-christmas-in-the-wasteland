@@ -2259,7 +2259,7 @@ def build_esp_file(tpl: dict, lands: dict[tuple[int, int], list[list[float]]], d
             if st == "NVNM" and len(sd) >= 16:
                 nv = bytearray(sd)
                 struct.pack_into("<I", nv, 12, FID_CELL_CLARA_REFUGE)
-                nv_bytes = bytes(nv).replace(old_door_le, b"\x00\x00\x00\x00")
+                nv_bytes = bytes(nv).replace(old_door_le, new_door_le)
                 nsubs.extend(pack_sub("NVNM", nv_bytes))
             else:
                 nsubs.extend(pack_sub(st, sd))
@@ -2688,6 +2688,13 @@ def main() -> None:
     dst_tex_ba2 = os.path.join(BUILD_OUT_DIR, BA2_TEX_NAME)
 
     build_esp_file(tpl, lands, dst_esp)
+    import sys as _sys
+    _ws_root = os.path.dirname(THIS_DIR)
+    if _ws_root not in _sys.path:
+        _sys.path.insert(0, _ws_root)
+    from fo4_esp_sanitizer import sanitize_esp as _sanitize_esp
+    _san_stats = _sanitize_esp(dst_esp)
+    print(f"[Sanitizer] {ESP_NAME} ({args.lang.upper()}): {_san_stats}")
 
     file_map: dict[str, str] = {}
     for fn in sorted(os.listdir(papyrus_out)):
