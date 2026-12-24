@@ -2259,7 +2259,13 @@ def build_esp_file(tpl: dict, lands: dict[tuple[int, int], list[list[float]]], d
             if st == "NVNM" and len(sd) >= 16:
                 nv = bytearray(sd)
                 struct.pack_into("<I", nv, 12, FID_CELL_CLARA_REFUGE)
-                nv_bytes = bytes(nv).replace(old_door_le, new_door_le)
+                # Strip the vanilla door link cleanly (count 1 -> 0, remove 10-byte <HII entry)
+                # so Clara cannot exit the refuge AND FO4Dump reports 0 NULL Door Link warnings.
+                _dl_pos = nv.find(old_door_le)
+                if _dl_pos >= 10 and struct.unpack_from("<I", nv, _dl_pos - 10)[0] == 1:
+                    struct.pack_into("<I", nv, _dl_pos - 10, 0)
+                    del nv[_dl_pos - 6 : _dl_pos + 4]
+                nv_bytes = bytes(nv)
                 nsubs.extend(pack_sub("NVNM", nv_bytes))
             else:
                 nsubs.extend(pack_sub(st, sd))
@@ -2481,7 +2487,7 @@ def build_esp_file(tpl: dict, lands: dict[tuple[int, int], list[list[float]]], d
     dc_pers.extend(make_refr(FID_REF_CLARA_DC_MARKER, VANILLA_STAT_XMARKER, (dc_x - 35.0, dc_y - 90.0, dc_z, 0.0, 0.0, 0.4)))
     dc_pers.extend(make_refr(FID_REF_TOMAS_DC_MARKER, VANILLA_STAT_XMARKER, (dc_x + 150.0, dc_y - 110.0, dc_z, 0.0, 0.0, 3.7)))
     dc_pers.extend(make_refr(FID_REF_MATEO_DC_MARKER, VANILLA_STAT_XMARKER, (dc_x + 115.0, dc_y - 65.0, dc_z, 0.0, 0.0, 3.4)))
-    dc_pers.extend(make_refr(FID_REF_F3_FAROL_DC, FID_ACTI_FAROL_DC, (dc_x - 88.0, dc_y - 68.0, dc_z + 2.0, 0.0, 0.0, 0.0), flags=0x00000C00))
+    dc_pers.extend(make_refr(FID_REF_F3_FAROL_DC, FID_ACTI_FAROL_DC, (dc_x - 88.0, dc_y - 68.0, dc_z + 2.0, 0.0, 0.0, 0.0), flags=0x20000C00))
     dc_pers.extend(make_refr(FID_REF_F3_CARTA_CALEB, FID_NOTE_CARTA_CALEB, (dc_x - 25.0, dc_y - 30.0, dc_z + 2.0, 0.0, 0.0, 0.6), flags=0x00000C00))
     dc_pers.extend(make_refr(FID_REF_F3_DESPEDIDA_ARBOL, FID_NOTE_DESPEDIDA_ARBOL, (dc_x - 50.0, dc_y - 25.0, dc_z + 2.0, 0.0, 0.0, 1.1), flags=0x00000C00))
     dc_pers.extend(make_refr(FID_REF_F3_LIGHT_TREE, VANILLA_LIGH_XMAS_ORANGE, (dc_x, dc_y, dc_z + 140.0, 0.0, 0.0, 0.0), enable_parent=FID_REF_F3_DC_FINALE_MARKER))

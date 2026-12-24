@@ -1250,6 +1250,9 @@ Event OnStageSet(int auiStageID, int auiItemID)
         EndIf
         If FarolNavidadDCRef
             FarolNavidadDCRef.Enable(True)
+            If FarolNavidadDCRef.Is3DLoaded()
+                FarolNavidadDCRef.SetMotionType(FarolNavidadDCRef.Motion_Keyframed, False)
+            EndIf
         EndIf
         If MsgRewardUnlocked
             MsgRewardUnlocked.Show()
@@ -1812,6 +1815,9 @@ Function EnterDiamondCityFinale()
     EndIf
     If FarolNavidadDCRef
         FarolNavidadDCRef.Enable(True)
+        If FarolNavidadDCRef.Is3DLoaded()
+            FarolNavidadDCRef.SetMotionType(FarolNavidadDCRef.Motion_Keyframed, False)
+        EndIf
     EndIf
     If SoundMilagroDC
         SoundMilagroDC.Play(Game.GetPlayer())
