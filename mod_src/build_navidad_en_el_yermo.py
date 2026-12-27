@@ -1547,7 +1547,7 @@ def build_esp_file(tpl: dict, lands: dict[tuple[int, int], list[list[float]]], d
         + make_acti(FID_ACTI_CLARA_TREE, "NEY_ACTI_ClaraTreeLight", DATA_ES.ITEMS_ES["tree_clara_name"], tpl["acti_generic_tpl"][3], vmad=tree_vmad, model_override=r"Interiors\Vault\SetDressing\VltXmasTree01.nif")
         + make_acti(FID_ACTI_LIBRO_LISTA, "NEY_ACTI_LibroLista", DATA_ES.ITEMS_ES["libro_lista_name"], tpl["acti_book_tpl"][3], vmad=lista_vmad)
         + make_acti(FID_ACTI_BOMBA_TOMAS, "NEY_ACTI_BombaTomas", DATA_ES.ITEMS_ES["bomba_tomas_name"], tpl["acti_generic_tpl"][3], vmad=pump_vmad, model_override=r"SetDressing\WaterPump\WaterPump01.nif")
-        + make_acti(FID_ACTI_FAROL_DC, "NEY_ACTI_FarolNavidadDC", DATA_ES.ITEMS_ES["farol_dc_name"], tpl["acti_lamp_tpl"][3], vmad=farol_dc_vmad, rnam_text=ex["rnam_dc_lights"])
+        + make_acti(FID_ACTI_FAROL_DC, "NEY_ACTI_FarolNavidadDC", DATA_ES.ITEMS_ES["farol_dc_name"], tpl["acti_lamp_tpl"][3], vmad=farol_dc_vmad, model_override=r"NEY\DCChristmasLanternStatic.nif", rnam_text=ex["rnam_dc_lights"])
         + make_acti(FID_ACTI_FAROL_ESPERANZA, "NEY_ACTI_FarolEsperanza", DATA_ES.ITEMS_ES["farol_esperanza_name"], tpl["acti_lamp_tpl"][3], extra_prps_happy=True)
     )
     grup_acti = pack_grup_top(b"ACTI", acti_recs)
@@ -2720,6 +2720,7 @@ def main() -> None:
         (r"Meshes\NEY\TomasSignMain.nif", os.path.join(ASSETS_DIR, "meshes", "NEY", "TomasSignMain.nif")),
         (r"Meshes\NEY\TomasSignCooler.nif", os.path.join(ASSETS_DIR, "meshes", "NEY", "TomasSignCooler.nif")),
         (r"Meshes\NEY\MateoSignMain.nif", os.path.join(ASSETS_DIR, "meshes", "NEY", "MateoSignMain.nif")),
+        (r"Meshes\NEY\DCChristmasLanternStatic.nif", os.path.join(ASSETS_DIR, "meshes", "NEY", "DCChristmasLanternStatic.nif")),
         (r"Materials\NEY\TomasSignMain.bgsm", os.path.join(ASSETS_DIR, "materials", "NEY", "TomasSignMain.bgsm")),
         (r"Materials\NEY\TomasSignCooler.bgsm", os.path.join(ASSETS_DIR, "materials", "NEY", "TomasSignCooler.bgsm")),
         (r"Materials\NEY\MateoSignMain.bgsm", os.path.join(ASSETS_DIR, "materials", "NEY", "MateoSignMain.bgsm")),

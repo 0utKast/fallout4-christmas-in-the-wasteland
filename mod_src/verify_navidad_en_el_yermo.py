@@ -587,6 +587,17 @@ def main() -> None:
     farol_misc_modl = next((sd.rstrip(b"\x00").decode("utf-8") for st, sd in iter_subrecords(by_fid[0x01000836][2]) if st == "MODL"), "")
     assert farol_misc_modl.lower().endswith(".nif"), f"MODL inválido en FID_MISC_FAROL_ESPERANZA: {farol_misc_modl!r}"
     assert 0x0100084C in by_fid and by_fid[0x0100084C][0] == "ACTI", "Falta ACTI Farol DC (0x0100084C)"
+    farol_dc_modl = next((sd.rstrip(b"\x00").decode("utf-8") for st, sd in iter_subrecords(by_fid[0x0100084C][2]) if st == "MODL"), "")
+    assert farol_dc_modl.replace("/", "\\").lower() == r"ney\dcchristmaslanternstatic.nif", f"MODL no estático en Farol DC: {farol_dc_modl!r}"
+    _dc_nif_p = os.path.join(THIS_DIR, "assets", "meshes", "NEY", "DCChristmasLanternStatic.nif")
+    assert os.path.isfile(_dc_nif_p), f"Falta {_dc_nif_p}"
+    _dc_nif_b = open(_dc_nif_p, "rb").read()
+    if THIS_DIR not in sys.path:
+        sys.path.insert(0, THIS_DIR)
+    from build_dc_lantern_static_nif import parse_nif_layout as _pnl
+    _dc_lay = _pnl(_dc_nif_b)
+    _dc_bsx = struct.unpack_from("<I", next(b for t, b in _dc_lay["blocks"] if t == "BSXFlags"), 4)[0]
+    assert (_dc_bsx & 0x40) == 0, f"DCChristmasLanternStatic.nif tiene bit Dynamic (0x40): BSX=0x{_dc_bsx:X}"
     farol_dc_rnam = next((sd.rstrip(b"\x00").decode("utf-8") for st, sd in iter_subrecords(by_fid[0x0100084C][2]) if st == "ATTX"), "")
     exp_rnam = DATA_ES.EXTRA_STRINGS["rnam_dc_lights"]
     assert farol_dc_rnam == exp_rnam, f"ATTX inesperado en Farol DC: {farol_dc_rnam!r} != {exp_rnam!r}"
@@ -687,7 +698,7 @@ def main() -> None:
     n_nif = exts_found.count(b"nif\x00")
     n_xwm = exts_found.count(b"xwm\x00")
     n_cdf = exts_found.count(b"cdf\x00")
-    assert n_pex == 11 and n_bgsm == 8 and n_nif == 7 and n_cdf == 1 and n_xwm >= 70, (
+    assert n_pex == 11 and n_bgsm == 8 and n_nif == 8 and n_cdf == 1 and n_xwm >= 70, (
         f"Conteo BA2 inesperado: pex={n_pex}, bgsm={n_bgsm}, nif={n_nif}, cdf={n_cdf}, xwm={n_xwm}"
     )
     main_names_raw = bdata[name_off:]
@@ -714,6 +725,7 @@ def main() -> None:
         b"tomassignmain.nif",
         b"tomassigncooler.nif",
         b"mateosignmain.nif",
+        b"dcchristmaslanternstatic.nif",
         b"tomassignmain.bgsm",
         b"tomassigncooler.bgsm",
         b"mateosignmain.bgsm",
